@@ -1,6 +1,6 @@
 {
-  "launcherUrl": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/v1.2.3/ZarixLauncher.exe",
-  "launcherSha256": "4610dce733cddd7aaea01f27292be18fb96b2bf3d5c0915b102bc49d4858e685",
+  "launcherUrl": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/v1.2.4/ZarixLauncher.exe",
+  "launcherSha256": "0cc96b56d6899dc18e64c3b7978c75b23e32ab9c61a744dfa5c93d0ae6a8bc69",
   "launcherName": "Zarix Launcher",
   "themeColor": "#ffffff",
   "discordUrl": "https://dsc.gg/careercity",
@@ -139,7 +139,8 @@
                 "size": 2748
               }
             ]
-          }
+          },
+          "section": "visual"
         },
         {
           "id": "career-enb-lite",
@@ -170,7 +171,8 @@
             "url": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-gfx-2611/career-enb-lite-2026.11.14.zip",
             "sha256": "ed25303619a0a4762051fe2078beb7ef1abf29013d3040829f496549bdae69f6",
             "size": 777968
-          }
+          },
+          "section": "visual"
         },
         {
           "id": "career-enb-winter",
@@ -203,7 +205,8 @@
           "featured": true,
           "featuredUntil": "2026-12-27",
           "badge": "ซีซันคริสต์มาส",
-          "theme": "xmas"
+          "theme": "xmas",
+          "section": "visual"
         },
         {
           "id": "sa-snow-conversion",
@@ -235,7 +238,8 @@
             "url": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-gfx-2611/sa-snow-conversion-2022.12.23.zip",
             "sha256": "5145332b83472090cfc411cd9f3eaa6089e0d3de7763c3fe1e68c0034ee18cd2",
             "size": 338376621
-          }
+          },
+          "section": "world"
         },
         {
           "id": "career-enb-sunset",
@@ -264,7 +268,8 @@
             "url": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-gfx-2611/career-enb-sunset-2026.11.14.zip",
             "sha256": "4fd63c7205cbd5940a3da6c4dcc23f24fc28a62ef8fc4e2e9cd5d25f883f283c",
             "size": 777336
-          }
+          },
+          "section": "visual"
         },
         {
           "id": "career-enb-ultralite",
@@ -293,7 +298,8 @@
             "url": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-gfx-2611/career-enb-ultralite-2026.11.14.zip",
             "sha256": "e5c010f4ad2bde6b087f8d79996c9f819430a25e938140908f6b73fdf36daa0b",
             "size": 777327
-          }
+          },
+          "section": "visual"
         },
         {
           "id": "career-enb-cloudworks",
@@ -322,7 +328,8 @@
             "url": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-gfx-2611/career-enb-cloudworks-2026.11.14.zip",
             "sha256": "3e646a91e4f4a0b4ee467ae23ed7a975fb1a1aeed950433e4d5024440848ba68",
             "size": 934887
-          }
+          },
+          "section": "visual"
         },
         {
           "id": "sadx3-ultra",
@@ -353,7 +360,8 @@
             "url": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-gfx-2611/sadx3-ultra-3.0b.zip",
             "sha256": "e39c36a86da54abba3f9e0ec872e00dd93c1993b88a5485a6835bbcd617ae348",
             "size": 7006625
-          }
+          },
+          "section": "visual"
         },
         {
           "id": "sadx3-cloudworks",
@@ -385,7 +393,8 @@
             "url": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-gfx-2611/sadx3-cloudworks-3.0b.zip",
             "sha256": "67fdb50a6ecdd3ce710f52f7929e54ec6fcdf01268082528e2b567de46d969f8",
             "size": 7150834
-          }
+          },
+          "section": "visual"
         },
         {
           "id": "sadx3-medium",
@@ -416,7 +425,8 @@
             "url": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-gfx-2611/sadx3-medium-3.0b.zip",
             "sha256": "55bb6460382e17e91794aab5cbedbba718128503dc14c77e41f20e0144ec27d6",
             "size": 7006662
-          }
+          },
+          "section": "visual"
         },
         {
           "id": "sadx3-verylow",
@@ -447,7 +457,8 @@
             "url": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-gfx-2611/sadx3-verylow-3.0b.zip",
             "sha256": "de45b862e523e5ffbdcb041af1abcc841eacd2863841cf3dd93c68920256396a",
             "size": 7006686
-          }
+          },
+          "section": "visual"
         },
         {
           "id": "enb-shader430",
@@ -478,7 +489,8 @@
             "url": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-enb-2611/enb-shader430-1.0.0.zip",
             "sha256": "517864c39e5b845b266edce2f3bf5b572f89642b4a097329fa72d0174d793f28",
             "size": 3509109
-          }
+          },
+          "section": "visual"
         },
         {
           "id": "enb-angel-warm",
@@ -509,7 +521,8 @@
             "url": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-enb-2611/enb-angel-warm-1.0.0.zip",
             "sha256": "594cb6207f9ca4e56871e9a857b88ce02f1089833f8cea9356a25211d5d4c295",
             "size": 2801977
-          }
+          },
+          "section": "visual"
         },
         {
           "id": "enb-angel-ccm",
@@ -540,7 +553,8 @@
             "url": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-enb-2611/enb-angel-ccm-1.0.0.zip",
             "sha256": "d59a7bcf24700e395c0bca5f46529585a7e01d20addccde4a98c00e60f65cedc",
             "size": 6361736
-          }
+          },
+          "section": "visual"
         },
         {
           "id": "enb-angel-pink",
@@ -571,7 +585,8 @@
             "url": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-enb-2611/enb-angel-pink-1.0.0.zip",
             "sha256": "fca201d9498b13edf0eaef241c610133b7a7d2d5431ea5a89466d99e4bd4733a",
             "size": 8460198
-          }
+          },
+          "section": "visual"
         },
         {
           "id": "enb-real-vision",
@@ -602,7 +617,8 @@
             "url": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-enb-2611/enb-real-vision-1.0.0.zip",
             "sha256": "0806e44ad3c026d44c49067ed51627e30e92cb72d81f82d2fcbde0610ebdc988",
             "size": 5284505
-          }
+          },
+          "section": "visual"
         },
         {
           "id": "enb-dreamer-verylow",
@@ -632,7 +648,8 @@
             "url": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-enb-2611/enb-dreamer-verylow-1.0.0.zip",
             "sha256": "4f007eee83d06789eb3e3607abc7faacfb88370be3d31f3168884094d7a08e0f",
             "size": 83037
-          }
+          },
+          "section": "visual"
         },
         {
           "id": "enb-visionx",
@@ -661,7 +678,8 @@
             "url": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-gfx-2611/enb-visionx-1.0.zip",
             "sha256": "b246e2358a26dd2e5295b43b323e4e0603cd24871546d832c9b2c2647c64aa65",
             "size": 6999362
-          }
+          },
+          "section": "visual"
         },
         {
           "id": "enb-nicenatural",
@@ -692,7 +710,8 @@
             "url": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-gfx-2611/enb-nicenatural-3.0.zip",
             "sha256": "c1e7e7cb76ffe918ccdfb6758277548b6dbe37f46650883e6ddb7f092ee11aeb",
             "size": 8474828
-          }
+          },
+          "section": "visual"
         },
         {
           "id": "enb-nicenatural-color",
@@ -723,7 +742,8 @@
             "url": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-gfx-2611/enb-nicenatural-color-3.0.zip",
             "sha256": "59ae99aad8b55af660ab21be7ced97660517cf22633153af7a9f94cf3484d3b8",
             "size": 8474830
-          }
+          },
+          "section": "visual"
         },
         {
           "id": "enb-dsa",
@@ -752,7 +772,8 @@
             "url": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-gfx-2611/enb-dsa-1.0.zip",
             "sha256": "e25963ebd2b36b9de756018466e18061fc2fe2fea2bf5dc89232703dd3121597",
             "size": 82266
-          }
+          },
+          "section": "visual"
         },
         {
           "id": "enb-lowpc",
@@ -782,7 +803,8 @@
             "url": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-gfx-2611/enb-lowpc-1.0.zip",
             "sha256": "df3f7d77123a919e30c431ad5a610d2c4c9c93a1a1b209b9c848ad84d0a0233d",
             "size": 149610
-          }
+          },
+          "section": "visual"
         },
         {
           "id": "enb-gtav-lowend",
@@ -812,7 +834,8 @@
             "url": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-gfx-2611/enb-gtav-lowend-1.0.zip",
             "sha256": "d63d8aa632862a7c72737fc6a70885c7ef6a4e134f100b2a3813ec328bf0b46e",
             "size": 87225
-          }
+          },
+          "section": "visual"
         },
         {
           "id": "p2dfx-sa",
@@ -842,7 +865,8 @@
             "url": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-gfx-2611/p2dfx-sa-2026.11.14.zip",
             "sha256": "c6f74939fb9e2a2747bd5215dfce1cc0fa009d237b782f826497bbb43c0a268f",
             "size": 3517259
-          }
+          },
+          "section": "visual"
         },
         {
           "id": "skygfx-sa",
@@ -870,7 +894,8 @@
             "url": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-gfx-2611/skygfx-sa-4.2b.zip",
             "sha256": "e3c4333360e36cd309129e44e8d41c861a8a2eb553cc4497a9683f713145d1e0",
             "size": 155718
-          }
+          },
+          "section": "visual"
         },
         {
           "id": "skygfx-sa-pc",
@@ -898,7 +923,8 @@
             "url": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-gfx-2611/skygfx-sa-pc-4.2b.zip",
             "sha256": "8e0171c800ad8dfe382702a80457e8884ec0ac0645a1bebdebfbcefe9328d5df",
             "size": 155729
-          }
+          },
+          "section": "visual"
         },
         {
           "id": "skygfx-sa-xbox",
@@ -926,7 +952,8 @@
             "url": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-gfx-2611/skygfx-sa-xbox-4.2b.zip",
             "sha256": "0239e4b820ca3b7b4063ca6f3e9a8b0b35058a1640b5e45b37a7269468f94448",
             "size": 155721
-          }
+          },
+          "section": "visual"
         },
         {
           "id": "skygfx-sa-mobile",
@@ -955,7 +982,8 @@
             "url": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-gfx-2611/skygfx-sa-mobile-4.2b.zip",
             "sha256": "2227fc95db3ef32b224d53d57c3b9f78a3e79dab6d68d88ef4b3656cf6457f02",
             "size": 157557
-          }
+          },
+          "section": "visual"
         },
         {
           "id": "enb-kakuseries",
@@ -986,6 +1014,2466 @@
             "url": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-gfx-2611/enb-kakuseries-0.430.zip",
             "sha256": "6c0439caafaa675a29b57a20729236a80348a1affbf5a970123e576d8a13abc4",
             "size": 8684385
+          },
+          "section": "visual"
+        },
+        {
+          "id": "sky-new-clouds",
+          "name": "เมฆใหม่ (New Clouds)",
+          "description": "เมฆบนฟ้าแบบใหม่ ละเอียดและนุ่มกว่าเดิม เห็นชัดตอนกลางวันและตอนเย็น\nเปลี่ยนแค่พื้นผิว (texture) ไม่มีสคริปต์ ไม่เปลี่ยนการเล่น\nใช้ particle.txd ของตัวเอง จึงติดตั้งพร้อมม็อดน้ำ/พาร์ติเคิลอื่นไม่ได้ (ทีละอัน)\nผู้สร้าง: matpila\nติดตั้ง/ลบได้ในคลิกเดียว ไฟล์โหลดตรงจากหน้าผู้สร้างบน GameBanana (เราไม่ได้เก็บไฟล์ไว้เอง)",
+          "author": "matpila",
+          "category": "graphics",
+          "kind": "textures",
+          "section": "sky",
+          "tier": "low",
+          "fpsNote": "FPS แทบไม่เปลี่ยน (VRAM +9 MB)",
+          "version": "3.0",
+          "images": [
+            "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-1201/sky-new-clouds-1.jpg",
+            "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-1201/sky-new-clouds-2.jpg"
+          ],
+          "lowEndWarning": false,
+          "license": "CC BY-NC-ND 4.0 (GameBanana: ติดตั้งได้ ห้ามแจกต่อ)",
+          "source": "https://gamebanana.com/mods/7783",
+          "targets": [
+            "KPLoader/zx-sky-new-clouds/"
+          ],
+          "installSize": 9006376,
+          "download": {
+            "type": "archive",
+            "format": "rar",
+            "url": "https://gamebanana.com/dl/37784",
+            "sha256": "18c4b37024bacf928c45280cb29e1112cb533aaa06421791cd88f960658092a5",
+            "size": 3356399,
+            "map": [
+              {
+                "from": "new clouds/models/particle.txd",
+                "to": "KPLoader/zx-sky-new-clouds/particle.txd",
+                "sha256": "af7038df4de055d983ea7aed54ee86d9a054003f3dd7e59f20dabbf7c1332d69",
+                "size": 9006376
+              }
+            ]
+          },
+          "group": "particle"
+        },
+        {
+          "id": "sky-moon-mars",
+          "name": "ดวงจันทร์ดาวอังคาร (Mars)",
+          "description": "เปลี่ยนดวงจันทร์ตอนกลางคืนเป็นดาวอังคารสีแดง ส่วนอื่นเหมือนเกมเดิม\nเปลี่ยนแค่พื้นผิว (texture) ไม่มีสคริปต์ ไม่เปลี่ยนการเล่น\nใช้ particle.txd ของตัวเอง (ทีละอันกับม็อดน้ำ/เมฆ/พาร์ติเคิล)\nผู้สร้าง: Arman Ossi Loko\nติดตั้ง/ลบได้ในคลิกเดียว ไฟล์โหลดตรงจากหน้าผู้สร้างบน GameBanana (เราไม่ได้เก็บไฟล์ไว้เอง)",
+          "author": "Arman Ossi Loko",
+          "category": "graphics",
+          "kind": "textures",
+          "section": "sky",
+          "tier": "low",
+          "fpsNote": "FPS ไม่เปลี่ยน",
+          "version": "1.0",
+          "images": [
+            "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-1201/sky-moon-mars-1.jpg",
+            "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-1201/sky-moon-mars-2.jpg"
+          ],
+          "lowEndWarning": false,
+          "license": "CC BY-NC-ND 4.0 (GameBanana: ติดตั้งได้ ห้ามแจกต่อ)",
+          "source": "https://gamebanana.com/mods/7774",
+          "targets": [
+            "KPLoader/zx-sky-moon-mars/"
+          ],
+          "installSize": 1879336,
+          "download": {
+            "type": "archive",
+            "format": "7z",
+            "url": "https://gamebanana.com/dl/38212",
+            "sha256": "79f404e703b4f93991de9153bbec2528b4738f2b9a36a164285056e5ee212499",
+            "size": 171503,
+            "map": [
+              {
+                "from": "models_48/particle.txd",
+                "to": "KPLoader/zx-sky-moon-mars/particle.txd",
+                "sha256": "8f8308132fb3736368c2dd8cee999fc4b26d705b86792e4365e892bbdb740d07",
+                "size": 1879336
+              }
+            ]
+          },
+          "group": "particle"
+        },
+        {
+          "id": "sky-moon-venus",
+          "name": "ดวงจันทร์ดาวศุกร์ (Venus)",
+          "description": "เปลี่ยนดวงจันทร์ตอนกลางคืนเป็นดาวศุกร์ ส่วนอื่นเหมือนเกมเดิม ไฟล์เล็กมาก\nเปลี่ยนแค่พื้นผิว (texture) ไม่มีสคริปต์ ไม่เปลี่ยนการเล่น\nใช้ particle.txd ของตัวเอง (ทีละอันกับม็อดน้ำ/เมฆ/พาร์ติเคิล)\nผู้สร้าง: Arman Ossi Loko\nติดตั้ง/ลบได้ในคลิกเดียว ไฟล์โหลดตรงจากหน้าผู้สร้างบน GameBanana (เราไม่ได้เก็บไฟล์ไว้เอง)",
+          "author": "Arman Ossi Loko",
+          "category": "graphics",
+          "kind": "textures",
+          "section": "sky",
+          "tier": "low",
+          "fpsNote": "FPS ไม่เปลี่ยน",
+          "version": "1.0",
+          "images": [
+            "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-1201/sky-moon-venus-1.jpg",
+            "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-1201/sky-moon-venus-2.jpg"
+          ],
+          "lowEndWarning": false,
+          "license": "CC BY-NC-ND 4.0 (GameBanana: ติดตั้งได้ ห้ามแจกต่อ)",
+          "source": "https://gamebanana.com/mods/7777",
+          "targets": [
+            "KPLoader/zx-sky-moon-venus/"
+          ],
+          "installSize": 896296,
+          "download": {
+            "type": "archive",
+            "format": "rar",
+            "url": "https://gamebanana.com/dl/38188",
+            "sha256": "64fbef8eaded884151f9b9db582d959de8dc15984c63e87e545e437636ead853",
+            "size": 149292,
+            "map": [
+              {
+                "from": "models_43/particle.txd",
+                "to": "KPLoader/zx-sky-moon-venus/particle.txd",
+                "sha256": "4b7f693280ed099c3b82aae80e7ce84492baf561f6027c2d61b06bff6b8e3385",
+                "size": 896296
+              }
+            ]
+          },
+          "group": "particle"
+        },
+        {
+          "id": "water-guru",
+          "name": "น้ำทะเลใส (Guru Water)",
+          "description": "น้ำทะเลสีฟ้าใสแบบทะเลเขตร้อน มองลงไปเห็นพื้นทราย ทั้งชายหาดและแม่น้ำ\nเปลี่ยนแค่พื้นผิว (texture) ไม่มีสคริปต์ ไม่เปลี่ยนการเล่น\nใช้ particle.txd ของตัวเอง (ทีละอันกับม็อดเมฆ/พาร์ติเคิล)\nผู้สร้าง: GTA_SA_Guru_ZIM\nติดตั้ง/ลบได้ในคลิกเดียว ไฟล์โหลดตรงจากหน้าผู้สร้างบน GameBanana (เราไม่ได้เก็บไฟล์ไว้เอง)",
+          "author": "GTA_SA_Guru_ZIM",
+          "category": "graphics",
+          "kind": "textures",
+          "section": "world",
+          "tier": "medium",
+          "fpsNote": "FPS แทบไม่เปลี่ยน (VRAM +16 MB)",
+          "version": "1.0",
+          "images": [
+            "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-1201/water-guru-1.jpg",
+            "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-1201/water-guru-2.jpg"
+          ],
+          "lowEndWarning": false,
+          "license": "CC BY-NC-ND 4.0 (GameBanana: ติดตั้งได้ ห้ามแจกต่อ)",
+          "source": "https://gamebanana.com/mods/7785",
+          "targets": [
+            "KPLoader/zx-water-guru/"
+          ],
+          "installSize": 16701352,
+          "download": {
+            "type": "archive",
+            "format": "rar",
+            "url": "https://gamebanana.com/dl/37777",
+            "sha256": "daa8f4d43a6c993374ce102ae591ed57e82521ebe9db901c58d8f608fa018807",
+            "size": 2845157,
+            "map": [
+              {
+                "from": "particle.txd",
+                "to": "KPLoader/zx-water-guru/particle.txd",
+                "sha256": "8359413352bfcb5029684b5d230475c18c64c82a9e4c53eba23dc420dd2541f7",
+                "size": 16701352
+              }
+            ]
+          },
+          "group": "particle"
+        },
+        {
+          "id": "water-blue",
+          "name": "น้ำสีฟ้า (Blue Water)",
+          "description": "น้ำทะเลสีฟ้าสดแทนสีเขียวหม่นของเกมเดิม ไฟล์เล็ก เหมาะกับคอมสเปกต่ำ\nเปลี่ยนแค่พื้นผิว (texture) ไม่มีสคริปต์ ไม่เปลี่ยนการเล่น\nใช้ particle.txd ของตัวเอง (ทีละอันกับม็อดเมฆ/พาร์ติเคิล)\nผู้สร้าง: ไม่ระบุ (อัปโหลดโดย Arman Ossi Loko)\nติดตั้ง/ลบได้ในคลิกเดียว ไฟล์โหลดตรงจากหน้าผู้สร้างบน GameBanana (เราไม่ได้เก็บไฟล์ไว้เอง)",
+          "author": "Unknown",
+          "category": "graphics",
+          "kind": "textures",
+          "section": "world",
+          "tier": "low",
+          "fpsNote": "FPS ไม่เปลี่ยน",
+          "version": "1.0",
+          "images": [
+            "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-1201/water-blue-1.jpg",
+            "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-1201/water-blue-2.jpg"
+          ],
+          "lowEndWarning": false,
+          "license": "CC BY-NC-ND 4.0 (GameBanana: ติดตั้งได้ ห้ามแจกต่อ)",
+          "source": "https://gamebanana.com/mods/7781",
+          "targets": [
+            "KPLoader/zx-water-blue/"
+          ],
+          "installSize": 1879336,
+          "download": {
+            "type": "archive",
+            "format": "rar",
+            "url": "https://gamebanana.com/dl/38514",
+            "sha256": "bc8fb6907fb98768665a3f1817924a98173e24ce465cdd948091d84d3acc3d37",
+            "size": 383122,
+            "map": [
+              {
+                "from": "gta san andreas/models/particle.txd",
+                "to": "KPLoader/zx-water-blue/particle.txd",
+                "sha256": "e3b2247e0abb056c5adb3ba8692d3e91082169309a42422768b51363406abe3b",
+                "size": 1879336
+              }
+            ]
+          },
+          "group": "particle"
+        },
+        {
+          "id": "world-tags-gsf",
+          "name": "แท็กกำแพง Grove Street HD",
+          "description": "แท็กพ่นสีบนกำแพงทั่ว Los Santos เปลี่ยนเป็นลาย Grove Street Families แบบคมชัด\nเปลี่ยนแค่พื้นผิว (texture) ไม่มีสคริปต์ ไม่เปลี่ยนการเล่น\nผู้สร้าง: hiennth\nติดตั้ง/ลบได้ในคลิกเดียว ไฟล์โหลดตรงจากหน้าผู้สร้างบน GameBanana (เราไม่ได้เก็บไฟล์ไว้เอง)",
+          "author": "hiennth",
+          "category": "graphics",
+          "kind": "textures",
+          "section": "world",
+          "tier": "low",
+          "fpsNote": "FPS ไม่เปลี่ยน",
+          "version": "1.0",
+          "images": [
+            "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-1201/world-tags-gsf-1.jpg",
+            "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-1201/world-tags-gsf-2.jpg"
+          ],
+          "lowEndWarning": false,
+          "license": "CC BY-NC-ND 4.0 (GameBanana: ติดตั้งได้ ห้ามแจกต่อ)",
+          "source": "https://gamebanana.com/mods/7782",
+          "targets": [
+            "KPLoader/zx-world-tags-gsf/"
+          ],
+          "installSize": 4884480,
+          "download": {
+            "type": "archive",
+            "format": "rar",
+            "url": "https://gamebanana.com/dl/37620",
+            "sha256": "318d7968605b00fa06a82db431eae5d0ab2cd6b86af12420184f4821232aaf3b",
+            "size": 1651786,
+            "map": [
+              {
+                "from": "tags/tags2_lalae.txd",
+                "to": "KPLoader/zx-world-tags-gsf/tags2_lalae.txd",
+                "sha256": "ab948bfb50558ad268e035d72e79137760e2090cc615589ec7a8d7912faf2e88",
+                "size": 542720
+              },
+              {
+                "from": "tags/tags_laazteca.txd",
+                "to": "KPLoader/zx-world-tags-gsf/tags_laazteca.txd",
+                "sha256": "00b3ec0d278d58287c678206b78e5b7b3cc198c1655872f7c9b1d477b234324c",
+                "size": 542720
+              },
+              {
+                "from": "tags/tags_lafront.txd",
+                "to": "KPLoader/zx-world-tags-gsf/tags_lafront.txd",
+                "sha256": "ab948bfb50558ad268e035d72e79137760e2090cc615589ec7a8d7912faf2e88",
+                "size": 542720
+              },
+              {
+                "from": "tags/tags_lakilo.txd",
+                "to": "KPLoader/zx-world-tags-gsf/tags_lakilo.txd",
+                "sha256": "15eecd3fb381524a7628d34841fef6fdde30f6913516ff91419d8d3a49805774",
+                "size": 542720
+              },
+              {
+                "from": "tags/tags_larifa.txd",
+                "to": "KPLoader/zx-world-tags-gsf/tags_larifa.txd",
+                "sha256": "125b7315aa37418151abd0458e8cd132f2adaf7844953332755cbfd681b88b5c",
+                "size": 542720
+              },
+              {
+                "from": "tags/tags_larollin.txd",
+                "to": "KPLoader/zx-world-tags-gsf/tags_larollin.txd",
+                "sha256": "c05a595c34bd12e78d9f3a57c77506660d27643fc2d94c0e28cd19939cb57035",
+                "size": 542720
+              },
+              {
+                "from": "tags/tags_laseville.txd",
+                "to": "KPLoader/zx-world-tags-gsf/tags_laseville.txd",
+                "sha256": "70615df78268e331d8bc4c009cad34cc1ac86f6e20b8f2980f3754c0bb16ed72",
+                "size": 542720
+              },
+              {
+                "from": "tags/tags_latemple.txd",
+                "to": "KPLoader/zx-world-tags-gsf/tags_latemple.txd",
+                "sha256": "f0d1ed607b2992409cb75486930911c968e7e6130767a4151a12af09c8d92d18",
+                "size": 542720
+              },
+              {
+                "from": "tags/tags_lavagos.txd",
+                "to": "KPLoader/zx-world-tags-gsf/tags_lavagos.txd",
+                "sha256": "5304ff89e0b166c8185095b5133924706f19ef76e992ee2d971883ab261d66b8",
+                "size": 542720
+              }
+            ]
+          },
+          "group": "tags"
+        },
+        {
+          "id": "world-tags-graffiti",
+          "name": "กราฟฟิตี้ใหม่ (New Graffitis)",
+          "description": "แท็กพ่นสีบนกำแพงทั่ว Los Santos เปลี่ยนเป็นงานกราฟฟิตี้ลายใหม่\nเปลี่ยนแค่พื้นผิว (texture) ไม่มีสคริปต์ ไม่เปลี่ยนการเล่น\nผู้สร้าง: Arman Ossi Loko\nติดตั้ง/ลบได้ในคลิกเดียว ไฟล์โหลดตรงจากหน้าผู้สร้างบน GameBanana (เราไม่ได้เก็บไฟล์ไว้เอง)",
+          "author": "Arman Ossi Loko",
+          "category": "graphics",
+          "kind": "textures",
+          "section": "world",
+          "tier": "low",
+          "fpsNote": "FPS ไม่เปลี่ยน",
+          "version": "1.0",
+          "images": [
+            "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-1201/world-tags-graffiti-1.jpg",
+            "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-1201/world-tags-graffiti-2.jpg"
+          ],
+          "lowEndWarning": false,
+          "license": "CC BY-NC-ND 4.0 (GameBanana: ติดตั้งได้ ห้ามแจกต่อ)",
+          "source": "https://gamebanana.com/mods/7778",
+          "targets": [
+            "KPLoader/zx-world-tags-graffiti/"
+          ],
+          "installSize": 1196328,
+          "download": {
+            "type": "archive",
+            "format": "7z",
+            "url": "https://gamebanana.com/dl/38177",
+            "sha256": "064707add5a516e509639b12085af9c5ff64b2f036e9016e31098830447b4190",
+            "size": 244844,
+            "map": [
+              {
+                "from": "gta3.img/tags2_lalae.txd",
+                "to": "KPLoader/zx-world-tags-graffiti/tags2_lalae.txd",
+                "sha256": "3a56239c6d6e7270bc6d9fc2e0bd7bbf5c44f4be8032e84cec41fb794d029a5c",
+                "size": 133120
+              },
+              {
+                "from": "gta3.img/tags_laazteca.txd",
+                "to": "KPLoader/zx-world-tags-graffiti/tags_laazteca.txd",
+                "sha256": "715ddf502c6dc1b475659fae9cb84fa8370fa43368ad0d2b3bcf7ea79629c14e",
+                "size": 133120
+              },
+              {
+                "from": "gta3.img/tags_lafront.txd",
+                "to": "KPLoader/zx-world-tags-graffiti/tags_lafront.txd",
+                "sha256": "9067d7ab3f31117b3acb17870516ed8e4361cbcfe136cd7a99a1b82c39a2a85c",
+                "size": 131368
+              },
+              {
+                "from": "gta3.img/tags_lakilo.txd",
+                "to": "KPLoader/zx-world-tags-graffiti/tags_lakilo.txd",
+                "sha256": "2a997966958b055a7f56f11b1bc583110b048acb32532ef34c5fb679bb662231",
+                "size": 133120
+              },
+              {
+                "from": "gta3.img/tags_larifa.txd",
+                "to": "KPLoader/zx-world-tags-graffiti/tags_larifa.txd",
+                "sha256": "6ff2008d8ef6529f9772b7c8881bcf05f0db52f673af4d0975b84979c34d6f07",
+                "size": 133120
+              },
+              {
+                "from": "gta3.img/tags_larollin.txd",
+                "to": "KPLoader/zx-world-tags-graffiti/tags_larollin.txd",
+                "sha256": "4b565f1d1ff0e161acf9701ef6c2221fcfc9aca8e42612b1eaa31240a926f44a",
+                "size": 133120
+              },
+              {
+                "from": "gta3.img/tags_laseville.txd",
+                "to": "KPLoader/zx-world-tags-graffiti/tags_laseville.txd",
+                "sha256": "5be8c242717e9551211e8e9e3c0a758f0c4966ffb58b1f3d512e24bba56aec63",
+                "size": 133120
+              },
+              {
+                "from": "gta3.img/tags_latemple.txd",
+                "to": "KPLoader/zx-world-tags-graffiti/tags_latemple.txd",
+                "sha256": "9baad98157e250cc5a56f1f3169a25aebf0eefb4ea89e7dbc32db56e8b580db0",
+                "size": 133120
+              },
+              {
+                "from": "gta3.img/tags_lavagos.txd",
+                "to": "KPLoader/zx-world-tags-graffiti/tags_lavagos.txd",
+                "sha256": "4ea4bcd26b3f0a5c3517da5befdc53ac427539c0ad4db05f5ba5fdbc7216d9bd",
+                "size": 133120
+              }
+            ]
+          },
+          "group": "tags"
+        },
+        {
+          "id": "fx-cdog-particles",
+          "name": "พาร์ติเคิล C-Dog (ไฟ/เลือด/น้ำ/ทราย)",
+          "description": "แสงไฟ ดวงจันทร์ เลือด น้ำ และทรายแบบใหม่ ไฟล์เล็ก เหมาะกับคอมทุกระดับ\nเปลี่ยนแค่พื้นผิว (texture) ไม่มีสคริปต์ ไม่เปลี่ยนการเล่น\nใช้ particle.txd ของตัวเอง (ทีละอันกับม็อดน้ำ/เมฆ)\nผู้สร้าง: C-Dog\nติดตั้ง/ลบได้ในคลิกเดียว ไฟล์โหลดตรงจากหน้าผู้สร้างบน GameBanana (เราไม่ได้เก็บไฟล์ไว้เอง)",
+          "author": "C-Dog",
+          "category": "graphics",
+          "kind": "textures",
+          "section": "effects",
+          "tier": "low",
+          "fpsNote": "FPS ไม่เปลี่ยน",
+          "version": "4.0",
+          "images": [
+            "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-1201/fx-cdog-particles-1.jpg",
+            "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-1201/fx-cdog-particles-2.jpg"
+          ],
+          "lowEndWarning": false,
+          "license": "CC BY-NC-ND 4.0 (GameBanana: ติดตั้งได้ ห้ามแจกต่อ)",
+          "source": "https://gamebanana.com/mods/7776",
+          "targets": [
+            "KPLoader/zx-fx-cdog-particles/"
+          ],
+          "installSize": 1203496,
+          "download": {
+            "type": "archive",
+            "format": "7z",
+            "url": "https://gamebanana.com/dl/38213",
+            "sha256": "8e3fa711fe340628b208309a25680acf03faae7cea5c7732619c06519b422003",
+            "size": 208460,
+            "map": [
+              {
+                "from": "particle.txd",
+                "to": "KPLoader/zx-fx-cdog-particles/particle.txd",
+                "sha256": "8dd7877b9a637852c9213a83e4e0fb312ed9c05a0d2a07c8430ab55eae1e15c3",
+                "size": 1203496
+              }
+            ]
+          },
+          "group": "particle"
+        },
+        {
+          "id": "fx-new-effects",
+          "name": "เอฟเฟกต์ใหม่ HD (New Effects)",
+          "description": "ควัน ไฟ ระเบิด ประกายไฟ และฝุ่นแบบความละเอียดสูง\nใช้แค่ texture ของเอฟเฟกต์ (effectsPC.txd + particle.txd) ไม่แตะ effects.fxp ของเซิร์ฟ เอฟเฟกต์ของ Career ยังครบ\nใช้ particle.txd ของตัวเอง (ทีละอันกับม็อดน้ำ/เมฆ)\nผู้สร้าง: AntisocialGTASA (texture บางส่วนจาก Overdose Effects ของ Function-X)\nติดตั้ง/ลบได้ในคลิกเดียว ไฟล์โหลดตรงจากหน้าผู้สร้างบน GameBanana (เราไม่ได้เก็บไฟล์ไว้เอง)",
+          "author": "AntisocialGTASA",
+          "category": "graphics",
+          "kind": "textures",
+          "section": "effects",
+          "tier": "medium",
+          "fpsNote": "FPS ลด ~0-5% ตอนมีควัน/ระเบิดเยอะ",
+          "version": "1.0",
+          "images": [
+            "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-1201/fx-new-effects-1.jpg",
+            "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-1201/fx-new-effects-2.jpg"
+          ],
+          "lowEndWarning": false,
+          "license": "CC BY-NC-ND 4.0 (GameBanana: ติดตั้งได้ ห้ามแจกต่อ)",
+          "source": "https://gamebanana.com/mods/12808",
+          "targets": [
+            "KPLoader/zx-fx-new-effects/"
+          ],
+          "installSize": 35392080,
+          "download": {
+            "type": "archive",
+            "format": "rar",
+            "url": "https://gamebanana.com/dl/40872",
+            "sha256": "1187e8ff37730bf532223097c75336f03a75a9ec6dfbbd599563a9df08982dfc",
+            "size": 11461991,
+            "map": [
+              {
+                "from": "effectsPC.txd",
+                "to": "KPLoader/zx-fx-new-effects/effectsPC.txd",
+                "sha256": "c851329d89caaee95576abef38edfc31e0de77b0ecb644cf9d6cfe44b3e48f44",
+                "size": 19491112
+              },
+              {
+                "from": "particle.txd",
+                "to": "KPLoader/zx-fx-new-effects/particle.txd",
+                "sha256": "09ea16a747723d81754686f2cfaaf7c9e3427ef701dbdc1d08fe0e57a1f8e7eb",
+                "size": 15900968
+              }
+            ]
+          },
+          "group": "particle",
+          "conflicts": [
+            "fx-overdose",
+            "fx-manobrenin",
+            "fx-remastered"
+          ]
+        },
+        {
+          "id": "fx-overdose",
+          "name": "Overdose Effects",
+          "description": "ควัน ไฟ เลือด และระเบิดแบบสมจริง สีเข้มขึ้น\nใช้แค่ texture ของเอฟเฟกต์ (effectsPC.txd + particle.txd) ไม่แตะ effects.fxp ของเซิร์ฟ\nใช้ particle.txd ของตัวเอง (ทีละอันกับม็อดน้ำ/เมฆ)\nผู้สร้าง: Function-X (เอฟเฟกต์), Dylan.cs (particle.txd)\nติดตั้ง/ลบได้ในคลิกเดียว ไฟล์โหลดตรงจากหน้าผู้สร้างบน GameBanana (เราไม่ได้เก็บไฟล์ไว้เอง)",
+          "author": "Function-X, Dylan.cs",
+          "category": "graphics",
+          "kind": "textures",
+          "section": "effects",
+          "tier": "medium",
+          "fpsNote": "FPS ลด ~0-5% ตอนมีควัน/ระเบิดเยอะ",
+          "version": "1.0",
+          "images": [
+            "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-1201/fx-overdose-1.jpg",
+            "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-1201/fx-overdose-2.jpg"
+          ],
+          "lowEndWarning": false,
+          "license": "CC BY-NC-ND 4.0 (GameBanana: ติดตั้งได้ ห้ามแจกต่อ)",
+          "source": "https://gamebanana.com/mods/12815",
+          "targets": [
+            "KPLoader/zx-fx-overdose/"
+          ],
+          "installSize": 19066448,
+          "download": {
+            "type": "archive",
+            "format": "rar",
+            "url": "https://gamebanana.com/dl/39333",
+            "sha256": "a7d540278f011fe4ba3a06804be8d16f2b528895ac22a0adb232598cf1461d81",
+            "size": 6640313,
+            "map": [
+              {
+                "from": "Overdose Effects/models/effectsPC.txd",
+                "to": "KPLoader/zx-fx-overdose/effectsPC.txd",
+                "sha256": "6c3f9a3b1ee0bebd3ae2383f270d7f47df398aef8030ae94f7c54e1623964031",
+                "size": 5552424
+              },
+              {
+                "from": "Overdose Effects/models/particle.txd",
+                "to": "KPLoader/zx-fx-overdose/particle.txd",
+                "sha256": "8b288543cf12e81ea48c86f23d430e4d04bf2228ed2dacf86df7b8e6ad8b6dbe",
+                "size": 13514024
+              }
+            ]
+          },
+          "group": "particle",
+          "conflicts": [
+            "fx-new-effects",
+            "fx-manobrenin",
+            "fx-remastered"
+          ]
+        },
+        {
+          "id": "fx-manobrenin",
+          "name": "เอฟเฟกต์ ManoBrenin",
+          "description": "ควัน ไฟ และประกายไฟโทนสีสดแบบ ManoBrenin\nใช้แค่ texture ของเอฟเฟกต์ (effectsPC.txd + particle.txd) ไม่ใช้ timecyc/ฟอนต์ในแพ็ก\nใช้ particle.txd ของตัวเอง (ทีละอันกับม็อดน้ำ/เมฆ)\nผู้สร้าง: ManoBrenin (อัปโหลดโดย Brenex)\nติดตั้ง/ลบได้ในคลิกเดียว ไฟล์โหลดตรงจากหน้าผู้สร้างบน GameBanana (เราไม่ได้เก็บไฟล์ไว้เอง)",
+          "author": "ManoBrenin",
+          "category": "graphics",
+          "kind": "textures",
+          "section": "effects",
+          "tier": "low",
+          "fpsNote": "FPS ไม่เปลี่ยน",
+          "version": "1.0",
+          "images": [
+            "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-1201/fx-manobrenin-1.jpg",
+            "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-1201/fx-manobrenin-2.jpg"
+          ],
+          "lowEndWarning": false,
+          "license": "CC BY-NC-ND 4.0 (GameBanana: ติดตั้งได้ ห้ามแจกต่อ)",
+          "source": "https://gamebanana.com/mods/27429",
+          "targets": [
+            "KPLoader/zx-fx-manobrenin/"
+          ],
+          "installSize": 8330064,
+          "download": {
+            "type": "archive",
+            "format": "rar",
+            "url": "https://gamebanana.com/dl/22683",
+            "sha256": "6d9db548934f5ec5629d0e4065e28fdc1bc3a94aa121389f48cdc5ebcef45531",
+            "size": 2059605,
+            "map": [
+              {
+                "from": "Effects + Timecyc + Fonts ManoBrenin/effectsPC.txd",
+                "to": "KPLoader/zx-fx-manobrenin/effectsPC.txd",
+                "sha256": "03d361f2e34f6666ae125a72d0b2c880c10d681f19310f57c1e7fad4816973b6",
+                "size": 3114536
+              },
+              {
+                "from": "Effects + Timecyc + Fonts ManoBrenin/particle.txd",
+                "to": "KPLoader/zx-fx-manobrenin/particle.txd",
+                "sha256": "e61f0f6ba4f1dc58728cca1be1619b12c06c2bb025782607cfb91bdd06ef6f67",
+                "size": 5215528
+              }
+            ]
+          },
+          "group": "particle",
+          "conflicts": [
+            "fx-new-effects",
+            "fx-overdose",
+            "fx-remastered"
+          ]
+        },
+        {
+          "id": "fx-remastered",
+          "name": "Remastered Effects",
+          "description": "texture ของควัน ไฟ ระเบิด และประกายไฟแบบรีมาสเตอร์ความละเอียดสูง\nใช้แค่ effectsPC.txd (ไม่ใช้สคริปต์ CLEO และ object.dat ในแพ็ก) จึงใช้ร่วมกับม็อดน้ำ/เมฆได้\nผู้สร้าง: Ezekiel (เอฟเฟกต์), Junior_Djjr (สคริปต์ ไม่ได้ใช้)\nติดตั้ง/ลบได้ในคลิกเดียว ไฟล์โหลดตรงจากหน้าผู้สร้างบน GameBanana (เราไม่ได้เก็บไฟล์ไว้เอง)",
+          "author": "Ezekiel",
+          "category": "graphics",
+          "kind": "textures",
+          "section": "effects",
+          "tier": "medium",
+          "fpsNote": "FPS ลด ~0-5% (VRAM +36 MB)",
+          "version": "1.0",
+          "images": [
+            "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-1201/fx-remastered-1.jpg",
+            "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-1201/fx-remastered-2.jpg"
+          ],
+          "lowEndWarning": true,
+          "license": "CC BY-NC-ND 4.0 (GameBanana: ติดตั้งได้ ห้ามแจกต่อ)",
+          "source": "https://gamebanana.com/mods/12814",
+          "targets": [
+            "KPLoader/zx-fx-remastered/"
+          ],
+          "installSize": 35853764,
+          "download": {
+            "type": "archive",
+            "format": "rar",
+            "url": "https://gamebanana.com/dl/39551",
+            "sha256": "d48f7bc8c4928003e82cc6dd7dfae8e251956b4b4caeb536aa97bf09eae23cc8",
+            "size": 7401322,
+            "map": [
+              {
+                "from": "Remastered Particles/SA-Dir/models/effectsPC.txd",
+                "to": "KPLoader/zx-fx-remastered/effectsPC.txd",
+                "sha256": "30719e9f090febd05d526e7e86cc8a40325fa9e4c0dfa3df1f937d5a322b40c7",
+                "size": 35853764
+              }
+            ]
+          },
+          "conflicts": [
+            "fx-new-effects",
+            "fx-overdose",
+            "fx-manobrenin"
+          ]
+        },
+        {
+          "id": "radar-detailed",
+          "name": "แผนที่เรดาร์ละเอียด (Detailed Radar)",
+          "description": "มินิแมพและแผนที่ละเอียดขึ้น เห็นถนน ตึก และพื้นที่ชัดกว่าเดิม ตำแหน่งเหมือนเดิมทุกอย่าง\nเปลี่ยนแค่ภาพแผนที่ (radar00-143) ไอคอนและกรอบมินิแมพของ Career เหมือนเดิม\nผู้สร้าง: BaygoN\nติดตั้ง/ลบได้ในคลิกเดียว ไฟล์โหลดตรงจากหน้าผู้สร้างบน GameBanana (เราไม่ได้เก็บไฟล์ไว้เอง)",
+          "author": "BaygoN",
+          "category": "graphics",
+          "kind": "ui",
+          "section": "visual",
+          "tier": "low",
+          "fpsNote": "FPS ไม่เปลี่ยน",
+          "version": "1.0",
+          "images": [
+            "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-1201/radar-detailed-1.jpg",
+            "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-1201/radar-detailed-2.jpg"
+          ],
+          "lowEndWarning": false,
+          "license": "CC BY-NC-ND 4.0 (GameBanana: ติดตั้งได้ ห้ามแจกต่อ)",
+          "source": "https://gamebanana.com/mods/27431",
+          "targets": [
+            "KPLoader/zx-radar-detailed/"
+          ],
+          "installSize": 4742784,
+          "download": {
+            "type": "archive",
+            "format": "zip",
+            "url": "https://gamebanana.com/dl/22889",
+            "sha256": "1668d1750eb8e2c8b70452ebb1d2b750995e71808d4017b1a741a38d21d8ab5b",
+            "size": 4231182,
+            "map": [
+              {
+                "from": "DetailedRadarMod/radar/radar00.txd",
+                "to": "KPLoader/zx-radar-detailed/radar00.txd",
+                "sha256": "4e3d2400f3a72e7f11fe1c79116b5fcf765a810ccba151494e84cb8dc9329066",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar01.txd",
+                "to": "KPLoader/zx-radar-detailed/radar01.txd",
+                "sha256": "3ac77f6792e8504f2bf8e2e6453b1645cb8b252e93f7bb2a2a88e343ce9aa37c",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar02.txd",
+                "to": "KPLoader/zx-radar-detailed/radar02.txd",
+                "sha256": "9331c3d7e3ce875c73ef682ca17e54d933fcd8b1c4282bb0bfae9d9bdb377b68",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar03.txd",
+                "to": "KPLoader/zx-radar-detailed/radar03.txd",
+                "sha256": "9b2a966794cae3ba0a21dc1427226c0832dce5e491e63fa59a4ef9d448714b99",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar04.txd",
+                "to": "KPLoader/zx-radar-detailed/radar04.txd",
+                "sha256": "ab566d556a0c0fbe3ca94e4c9a0d5578372d2729d7333b0c08a9694a35b90859",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar05.txd",
+                "to": "KPLoader/zx-radar-detailed/radar05.txd",
+                "sha256": "cb2e1351609f5f1747fcd80dfde2e237b2845328f6ab9b50e7e590c96bd4e088",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar06.txd",
+                "to": "KPLoader/zx-radar-detailed/radar06.txd",
+                "sha256": "b5411877ae33777992b618b60e982bac8e794e4cccd99a6e8184d4e8271a7c84",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar07.txd",
+                "to": "KPLoader/zx-radar-detailed/radar07.txd",
+                "sha256": "e6881e10cd9d228c3be2a94415bb9d6656f6458a276975cb5ded80e54a867c6c",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar08.txd",
+                "to": "KPLoader/zx-radar-detailed/radar08.txd",
+                "sha256": "fc9ad17f989679ec0053a3a0fcd11069ad6864ba12e5f7e598390f93966e7133",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar09.txd",
+                "to": "KPLoader/zx-radar-detailed/radar09.txd",
+                "sha256": "6e70b8c6583372a505d43a9b6b3b454ff345dedbf2c899bb05c8752ba407fd47",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar10.txd",
+                "to": "KPLoader/zx-radar-detailed/radar10.txd",
+                "sha256": "c04ee9bc8cc0e4908ec49cc792bc66e0e71a96cee041214c99b640acfc9d2fcf",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar100.txd",
+                "to": "KPLoader/zx-radar-detailed/radar100.txd",
+                "sha256": "8c7100b9c53c8f3fa979d81a226b1f44e2d2790a889b80475df4608764855707",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar101.txd",
+                "to": "KPLoader/zx-radar-detailed/radar101.txd",
+                "sha256": "15f808bb25781ffc16aadff3bde07798538db38914ae30a919e2061488080697",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar102.txd",
+                "to": "KPLoader/zx-radar-detailed/radar102.txd",
+                "sha256": "5912cd9b07125aa40c8c098afedbcd8ef1c9e4cd05ebb521ef05184f0a280384",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar103.txd",
+                "to": "KPLoader/zx-radar-detailed/radar103.txd",
+                "sha256": "0ee8ce1a42315d94510314758980de73444e82fbac4431131eed1e210ba7c6bc",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar104.txd",
+                "to": "KPLoader/zx-radar-detailed/radar104.txd",
+                "sha256": "e211053f1ce236b8c808ed53f36c65c2276686ead2e7633666531bfe3383555e",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar105.txd",
+                "to": "KPLoader/zx-radar-detailed/radar105.txd",
+                "sha256": "403ec13853eafa25986a7c1c571f694122efee6152c7b10d433f3987adaa160c",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar106.txd",
+                "to": "KPLoader/zx-radar-detailed/radar106.txd",
+                "sha256": "a5cf47c048c6c873dd457527792124755e86fb8291e4a0dea5c12b617fd6bbb7",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar107.txd",
+                "to": "KPLoader/zx-radar-detailed/radar107.txd",
+                "sha256": "96b66b783a30f0e044e3bba2cde5fb1905a9bc852551c92f306eff023c824dd1",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar108.txd",
+                "to": "KPLoader/zx-radar-detailed/radar108.txd",
+                "sha256": "c471cf83ad2b177148596da48dc1eb1ef89f38ea8684f6012b0e8db3b8d33e38",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar109.txd",
+                "to": "KPLoader/zx-radar-detailed/radar109.txd",
+                "sha256": "18a86bb8e26cf5d7dea958d92485d64aaa9b6ac681bbfe2e93d12bf0bfbfea52",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar11.txd",
+                "to": "KPLoader/zx-radar-detailed/radar11.txd",
+                "sha256": "37d8b72ca7e1193a886ac150abec85fb6157b04b468b598464de853396348200",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar110.txd",
+                "to": "KPLoader/zx-radar-detailed/radar110.txd",
+                "sha256": "02fd231cafa1cebe2ae32f818f9239d8bcb001524ee450fd943f25262cce7364",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar111.txd",
+                "to": "KPLoader/zx-radar-detailed/radar111.txd",
+                "sha256": "e831b877a7369ed15bfb4ffb2ef1455ff4eba2b5f579ab753a5eed363246af65",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar112.txd",
+                "to": "KPLoader/zx-radar-detailed/radar112.txd",
+                "sha256": "411fa27a3ce47497a57b12e22cb5be25421705891aae3f42a0ba06b3f7470791",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar113.txd",
+                "to": "KPLoader/zx-radar-detailed/radar113.txd",
+                "sha256": "889f98223b8d71299eeec66ea92ea6842ffcdb2ae70f6caca273dc64f4f1962a",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar114.txd",
+                "to": "KPLoader/zx-radar-detailed/radar114.txd",
+                "sha256": "f68f487dcd2ad67fa368522c36ba37ac35749c9a9d28ee06a2bd4cd99a58ba4f",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar115.txd",
+                "to": "KPLoader/zx-radar-detailed/radar115.txd",
+                "sha256": "4734c4e4d8e905923459773fe1867a7efd6bdd30c7700033f8a709ad058cb760",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar116.txd",
+                "to": "KPLoader/zx-radar-detailed/radar116.txd",
+                "sha256": "31b24ec3c21ff1552fa0f63fba8d8f482fe099f11b28e95a879b97e5ea75fe2f",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar117.txd",
+                "to": "KPLoader/zx-radar-detailed/radar117.txd",
+                "sha256": "d96f993a84d8cff8d0a4662d8177ab7520adcd7902ae64013111b5b9ad6c35a3",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar118.txd",
+                "to": "KPLoader/zx-radar-detailed/radar118.txd",
+                "sha256": "1213f9335153ebc5ff452761d15d308f54af531b86462db70551c80be567f83c",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar119.txd",
+                "to": "KPLoader/zx-radar-detailed/radar119.txd",
+                "sha256": "ad979034f5b841cab8d66cb0e662443d3636f7c03b8ebdf18341f2f749700c34",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar12.txd",
+                "to": "KPLoader/zx-radar-detailed/radar12.txd",
+                "sha256": "f465f99ca4264e1e13df6fc006be8228d6e0c85b0d4c9d333ebeb4652e883eb3",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar120.txd",
+                "to": "KPLoader/zx-radar-detailed/radar120.txd",
+                "sha256": "4711e9be12554b84409d81d40c2e15f8dfae3c416f50ad79dd0ae39dd3258fe8",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar121.txd",
+                "to": "KPLoader/zx-radar-detailed/radar121.txd",
+                "sha256": "fd0ca630e6ad6eaa5be41cfd73a0359c34a8c52ff6db792b7cd340f11146c682",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar122.txd",
+                "to": "KPLoader/zx-radar-detailed/radar122.txd",
+                "sha256": "6a4c0a1f3e4cc3d9b54f0c6e06e1240d304294ed5d5c13071fb07677faadb9cd",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar123.txd",
+                "to": "KPLoader/zx-radar-detailed/radar123.txd",
+                "sha256": "0471a3eec03a307bd130f2ab5c7bd51fdace25ea622533b8e9f8ceeede414c38",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar124.txd",
+                "to": "KPLoader/zx-radar-detailed/radar124.txd",
+                "sha256": "6fdb91c1ad3e2861757b944849a02b7c3500da08623d313b80d3cd0bab4b0508",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar125.txd",
+                "to": "KPLoader/zx-radar-detailed/radar125.txd",
+                "sha256": "3969fe22ec53daeccc4b51461cdcdb87f6b788de3ea1966c7a5d54c1cbe5b087",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar126.txd",
+                "to": "KPLoader/zx-radar-detailed/radar126.txd",
+                "sha256": "1f6a49e19dd68c88be40960dd41f28b9a69ffce3ac7f9c2667f6c6222aa707cb",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar127.txd",
+                "to": "KPLoader/zx-radar-detailed/radar127.txd",
+                "sha256": "3a03939d37cf013a30c5e401464c6aa70b58c77885b93d613f4ad2df1d125853",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar128.txd",
+                "to": "KPLoader/zx-radar-detailed/radar128.txd",
+                "sha256": "60ee52b27f6e4359261dcd22ac78bdf2c5f9366838875336b0da3cf5dc6542a0",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar129.txd",
+                "to": "KPLoader/zx-radar-detailed/radar129.txd",
+                "sha256": "a0aa7e1419059e3cdb91fb94681c99b91b13c0343cc58e383dbd93b9bc249a43",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar13.txd",
+                "to": "KPLoader/zx-radar-detailed/radar13.txd",
+                "sha256": "0b54efe82a79edb7da131a6251ecee829c34ab907cc3e71f28a2e737b51adf71",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar130.txd",
+                "to": "KPLoader/zx-radar-detailed/radar130.txd",
+                "sha256": "50a65b7f3b3e9f4282f327ebe413154131d6c1e2d5ea64cc58eaf2323b49cf3f",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar131.txd",
+                "to": "KPLoader/zx-radar-detailed/radar131.txd",
+                "sha256": "3037df213a3df40050e92f843e61e16e3a7d0bdd160b231a275a847f3cfffc89",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar132.txd",
+                "to": "KPLoader/zx-radar-detailed/radar132.txd",
+                "sha256": "ca512a70c2bf72075c2e638ccbf9e73fb15ac7d3f154329a14712e46f5189e00",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar133.txd",
+                "to": "KPLoader/zx-radar-detailed/radar133.txd",
+                "sha256": "7b14d629b9890cd647f1f5a002ba0d6dbc2e379962e40ce75e2cc37c18e2f665",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar134.txd",
+                "to": "KPLoader/zx-radar-detailed/radar134.txd",
+                "sha256": "9404c1033420314481e1747b6c9c4c51f38676f4281802ebbbabfbfb0d61f693",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar135.txd",
+                "to": "KPLoader/zx-radar-detailed/radar135.txd",
+                "sha256": "8759bbe86567ea1986dda118388db3d09aca4c05d6c507b29102b4bfbf78e0b6",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar136.txd",
+                "to": "KPLoader/zx-radar-detailed/radar136.txd",
+                "sha256": "aaab72d8111635825546f7a90448faa035fe36908ec16dc0701046d663902b9c",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar137.txd",
+                "to": "KPLoader/zx-radar-detailed/radar137.txd",
+                "sha256": "493dfd051abdffa4f85e51a7fe4995866d748cd90713d3577c1947ac6b8c44d6",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar138.txd",
+                "to": "KPLoader/zx-radar-detailed/radar138.txd",
+                "sha256": "dc1056e097a50e17ae04ed52c17e319495b465815c6b92a7d2ca39fe8e11eaf7",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar139.txd",
+                "to": "KPLoader/zx-radar-detailed/radar139.txd",
+                "sha256": "bb2c9727fe956191b45424736baab90dd1754f46545c1b75b331bc31998ffb8c",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar14.txd",
+                "to": "KPLoader/zx-radar-detailed/radar14.txd",
+                "sha256": "720fc7ffae50ac578828a618f64621fe9460b958f9eaf66457c7d7ab97eeabe6",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar140.txd",
+                "to": "KPLoader/zx-radar-detailed/radar140.txd",
+                "sha256": "6076c3608885dd209edd3afeea96d38342d47040026ea630a039e1d8abefc82a",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar141.txd",
+                "to": "KPLoader/zx-radar-detailed/radar141.txd",
+                "sha256": "dd653de611386e5e6e0b956a424415e8490e92e511908bef580c12367058b384",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar142.txd",
+                "to": "KPLoader/zx-radar-detailed/radar142.txd",
+                "sha256": "5b59b6db25ae4842ca237858af780d397ce5e35e71086349414e1174b02a056a",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar143.txd",
+                "to": "KPLoader/zx-radar-detailed/radar143.txd",
+                "sha256": "311a74034fa85da309d4cebf0adadc03f5f14b0e1d97c11d6aa90ddb32423d9c",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar15.txd",
+                "to": "KPLoader/zx-radar-detailed/radar15.txd",
+                "sha256": "7963326ae846c686970410ba6c2bf18a87d6698cbf14e2e569a7cdcea748ee00",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar16.txd",
+                "to": "KPLoader/zx-radar-detailed/radar16.txd",
+                "sha256": "24e17809b4e54e2beaa26ecca7df355515cceaa6c798a9009f26468836de2d21",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar17.txd",
+                "to": "KPLoader/zx-radar-detailed/radar17.txd",
+                "sha256": "ffc452070d11b910f627481c548ff24c9229a2bbd2039f70722c325a95fe0492",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar18.txd",
+                "to": "KPLoader/zx-radar-detailed/radar18.txd",
+                "sha256": "1dc206b9a4ac60aca2c5066f8403200afcdc0cffd06987c4aab723df5a0cabbd",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar19.txd",
+                "to": "KPLoader/zx-radar-detailed/radar19.txd",
+                "sha256": "c5b411946034ae5f386c9335d9b118775bb4803fab10c037fc297c3ee3ef3eaa",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar20.txd",
+                "to": "KPLoader/zx-radar-detailed/radar20.txd",
+                "sha256": "0d7f61c02d1381f08d89210cdf6b51178a6ac86fa76cf271fc95462bc4fa8e51",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar21.txd",
+                "to": "KPLoader/zx-radar-detailed/radar21.txd",
+                "sha256": "dbbd123a9a3689d4d77fd25b81f6fd8401d0bbccb0d7af4e3bee4b21abaced66",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar22.txd",
+                "to": "KPLoader/zx-radar-detailed/radar22.txd",
+                "sha256": "0c39cd5dfc8b6346b906cbca12cded26e2ccbab1d8fbe80b95f40255c143a2fc",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar23.txd",
+                "to": "KPLoader/zx-radar-detailed/radar23.txd",
+                "sha256": "f0966a2cfca8099b95ae78e482006121225816538410745558ee3a7e1d210fb8",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar24.txd",
+                "to": "KPLoader/zx-radar-detailed/radar24.txd",
+                "sha256": "42ab5a37afde838bc5f57eef6ee45bae41dc1bbfd894a85e20160ae15247cb17",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar25.txd",
+                "to": "KPLoader/zx-radar-detailed/radar25.txd",
+                "sha256": "3766b1a2fe6051d71863b60f8d8a0274dcde8ba010398a8075d285ae77e8dc38",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar26.txd",
+                "to": "KPLoader/zx-radar-detailed/radar26.txd",
+                "sha256": "2df6a3078999509cbd90575198fdf38ed5ce998a75f09b42bf7d5b9aca586f2b",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar27.txd",
+                "to": "KPLoader/zx-radar-detailed/radar27.txd",
+                "sha256": "64eaacfc9ff76b44843574d8c82834d8e367f1c1cb5513cfb54c0211826e5b83",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar28.txd",
+                "to": "KPLoader/zx-radar-detailed/radar28.txd",
+                "sha256": "77932c26214ae34fbf10e06dc01c7b8ef108cf9ff6b7c8d5182a1bdc4b4c03ff",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar29.txd",
+                "to": "KPLoader/zx-radar-detailed/radar29.txd",
+                "sha256": "97a3e765cadb9a8c2decde2e2595785365f8113a69dc2ea1b8bb01e54550376b",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar30.txd",
+                "to": "KPLoader/zx-radar-detailed/radar30.txd",
+                "sha256": "5d440e135019b3c2c253e61edee8119e8a567bb661e4b6da6ea0209acb1361f7",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar31.txd",
+                "to": "KPLoader/zx-radar-detailed/radar31.txd",
+                "sha256": "b473f45692b0ee710c4837b444d5f84b947ce6428bc353582eb6c40b67cb7d2b",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar32.txd",
+                "to": "KPLoader/zx-radar-detailed/radar32.txd",
+                "sha256": "84bffe35dd860457604f26d82f76f59a2ee20834872ed82baa1277eb75fb6ca7",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar33.txd",
+                "to": "KPLoader/zx-radar-detailed/radar33.txd",
+                "sha256": "aaa7634696acfe89fdd187caef68d6b7a7ae350dc3cedf06ffacb0aa09d86248",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar34.txd",
+                "to": "KPLoader/zx-radar-detailed/radar34.txd",
+                "sha256": "5d1151989494d9a689e4495cec81dd5694481a615479278a49175184324ce306",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar35.txd",
+                "to": "KPLoader/zx-radar-detailed/radar35.txd",
+                "sha256": "ccf1a49a2ba34e9cb2626e5493d1b7f5f816f27178af8b5d1b7861e2c0480ebc",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar36.txd",
+                "to": "KPLoader/zx-radar-detailed/radar36.txd",
+                "sha256": "c2da8ac617fc241c1c63b4f326bda172ee6c8442b9a83b0f0c21db0f0d38cef4",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar37.txd",
+                "to": "KPLoader/zx-radar-detailed/radar37.txd",
+                "sha256": "9bf415488baff8a93a65ed1d0ba4dcc4d0f453bf0122e669c8f1faecf09420a6",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar38.txd",
+                "to": "KPLoader/zx-radar-detailed/radar38.txd",
+                "sha256": "3c7146ad10fdd0ee6f61d2d72ae24796945a24d13437685c900d231795b726d2",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar39.txd",
+                "to": "KPLoader/zx-radar-detailed/radar39.txd",
+                "sha256": "b28b8c2e8e5b60bcadbfd768e171bd058803ef5ea19d9881bafc90db3775fbb4",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar40.txd",
+                "to": "KPLoader/zx-radar-detailed/radar40.txd",
+                "sha256": "4d99b795c37f835eeb79d233e68b78c020ff9bccd89e4898d829deab4a8fd115",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar41.txd",
+                "to": "KPLoader/zx-radar-detailed/radar41.txd",
+                "sha256": "f0da1c558f288b9db47d521d0074ba2822c77e4909f7fc6c09c6d116199f7502",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar42.txd",
+                "to": "KPLoader/zx-radar-detailed/radar42.txd",
+                "sha256": "3fc094b11b7ba483e021b966bae27027f2e9ee6fc0d2e137bd2dc2422066453d",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar43.txd",
+                "to": "KPLoader/zx-radar-detailed/radar43.txd",
+                "sha256": "5d1ebbc6f57dee67bb868bde947509fc13070c23e76a3516bb407e7d3164beed",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar44.txd",
+                "to": "KPLoader/zx-radar-detailed/radar44.txd",
+                "sha256": "31526c813c59df6b3e3867be4d7a3d7b653890b7f9f61cf02dee89cd32e21464",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar45.txd",
+                "to": "KPLoader/zx-radar-detailed/radar45.txd",
+                "sha256": "00d61c00038d92590d26a16ac627bf64268952e5f7c17f0fffd7810ddd944348",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar46.txd",
+                "to": "KPLoader/zx-radar-detailed/radar46.txd",
+                "sha256": "40777830678245ba9a8c2f24a2cc905d7ac9e295da15e785784e1aa08de87471",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar47.txd",
+                "to": "KPLoader/zx-radar-detailed/radar47.txd",
+                "sha256": "417976fbdf30d5477109877d5b86538db8f3c9752e512a62742ec0a347f3191f",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar48.txd",
+                "to": "KPLoader/zx-radar-detailed/radar48.txd",
+                "sha256": "5291596726e2a1f252c7ca9d30696e7b0808be86a5c56f590344d5337d36f992",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar49.txd",
+                "to": "KPLoader/zx-radar-detailed/radar49.txd",
+                "sha256": "48d94bc26dc457d30ad12038f73a1b5ef4e69889b8914ea2757347c26e17345c",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar50.txd",
+                "to": "KPLoader/zx-radar-detailed/radar50.txd",
+                "sha256": "f2405f54117d89e3a28edc9ae7d18158b32c080a7fd75fe1288ec719f340436a",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar51.txd",
+                "to": "KPLoader/zx-radar-detailed/radar51.txd",
+                "sha256": "534dc46843700edda192549f56c00a443650bf4cf6c6aa0281d3186cfdb03cd5",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar52.txd",
+                "to": "KPLoader/zx-radar-detailed/radar52.txd",
+                "sha256": "8742f6c1887dbaa26a5e9d031d19e8caf60ec20f0572bca26c8ed6a549a4cbf9",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar53.txd",
+                "to": "KPLoader/zx-radar-detailed/radar53.txd",
+                "sha256": "c4f28ab467271e26c9e354c8e59afe84da4e3d3e90997de856fc4860f5f74f9a",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar54.txd",
+                "to": "KPLoader/zx-radar-detailed/radar54.txd",
+                "sha256": "c4fbb885620f131eefec4f705ca94b810fa1b9d4d766f2aeb029e038508aa23a",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar55.txd",
+                "to": "KPLoader/zx-radar-detailed/radar55.txd",
+                "sha256": "40141516436680b1be56dc0055d3f411e8fa673a348ba080b98a0c3355742275",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar56.txd",
+                "to": "KPLoader/zx-radar-detailed/radar56.txd",
+                "sha256": "b3389dea6e0b57468bffaee8238c6ecfe3529af90eb1a0ae760cef094c2e1eea",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar57.txd",
+                "to": "KPLoader/zx-radar-detailed/radar57.txd",
+                "sha256": "40450462c00922ce3a0c0958a19f96b891c534407dd68c7de759b078dd02e6c4",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar58.txd",
+                "to": "KPLoader/zx-radar-detailed/radar58.txd",
+                "sha256": "42bf94d64b83d8b9003cce33fd72156236cdf19250b0a63e4cc59467ea1a65b6",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar59.txd",
+                "to": "KPLoader/zx-radar-detailed/radar59.txd",
+                "sha256": "f39fb9652914f2097a9a62cd12c44c13c3620d421ccb2ecbecfdd4d174e38d6b",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar60.txd",
+                "to": "KPLoader/zx-radar-detailed/radar60.txd",
+                "sha256": "1b8c89fc22900d4c23a9a9d8a9ed1e98030e446082a561dd69b2142d27fe68b6",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar61.txd",
+                "to": "KPLoader/zx-radar-detailed/radar61.txd",
+                "sha256": "127769a0907ea8d642e37c845b653761b6d51552ea284f4f8d20c164d5005840",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar62.txd",
+                "to": "KPLoader/zx-radar-detailed/radar62.txd",
+                "sha256": "b07550d08f79b36da92d979430a0878226683966b922daec12e66b3c38779d35",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar63.txd",
+                "to": "KPLoader/zx-radar-detailed/radar63.txd",
+                "sha256": "bc20dd90210a9731299837fbd00f4c4704465037aca30bcdd51d9b649974befe",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar64.txd",
+                "to": "KPLoader/zx-radar-detailed/radar64.txd",
+                "sha256": "6d02d7b7f237a4affcfe9b2f41050f32fe4d73fe52e149cf268e43071f906c8f",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar65.txd",
+                "to": "KPLoader/zx-radar-detailed/radar65.txd",
+                "sha256": "81849a9fdb515a97c4b60a0e5929f47b0cfa0144d77567526615468e4f26840b",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar66.txd",
+                "to": "KPLoader/zx-radar-detailed/radar66.txd",
+                "sha256": "50e8e17b497f6783a57904b2271ba237a20f17cb82613544977fe44396ffb94d",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar67.txd",
+                "to": "KPLoader/zx-radar-detailed/radar67.txd",
+                "sha256": "1735fc4b0ce9f84376999ad9ae08b0facc9c975127912c5f72f4ecbc0c758e02",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar68.txd",
+                "to": "KPLoader/zx-radar-detailed/radar68.txd",
+                "sha256": "ed520569b9d7986d5532b1546b77e0fc4ddab0d4a49a2622c115e1ba5b0df96c",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar69.txd",
+                "to": "KPLoader/zx-radar-detailed/radar69.txd",
+                "sha256": "a6c4f699b64814a829176fcc469c71708e92de8cdf2ad6196c64f7d798790ab5",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar70.txd",
+                "to": "KPLoader/zx-radar-detailed/radar70.txd",
+                "sha256": "45baafe6640b323f3feb6fb4617ee11d1a6486dc577eb245ddae4b1ec47d191e",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar71.txd",
+                "to": "KPLoader/zx-radar-detailed/radar71.txd",
+                "sha256": "65610990a8a1570b172fe92a01adcfcdafa6be7cb4a982b3737df2e7b036a821",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar72.txd",
+                "to": "KPLoader/zx-radar-detailed/radar72.txd",
+                "sha256": "f0fa6bd7e5435db384a9b737d9354a0aa81aea4b3f9ab3b3d8971cd7491cb6e9",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar73.txd",
+                "to": "KPLoader/zx-radar-detailed/radar73.txd",
+                "sha256": "3e36423b0dc1a5acd4ed71b322c843571e896e522b55fcf252b2e793d6a610f5",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar74.txd",
+                "to": "KPLoader/zx-radar-detailed/radar74.txd",
+                "sha256": "617e0af40b0ec00b50b26e1c1b5b070dbf6e878bfdb333e5cf4bbc5dfeddac07",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar75.txd",
+                "to": "KPLoader/zx-radar-detailed/radar75.txd",
+                "sha256": "4b495bc94749fa6d21c73cbba55a10ccca44292e2f621cd320a6fdfc7e8d8893",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar76.txd",
+                "to": "KPLoader/zx-radar-detailed/radar76.txd",
+                "sha256": "abc4e6a7ee50da339407553510f092ab3b4382c3cf7c5f1937d3a27999a90723",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar77.txd",
+                "to": "KPLoader/zx-radar-detailed/radar77.txd",
+                "sha256": "bbd37a9eb3ef919f7e3d4f781eeff01dc6edc8ac0ef4d006cbfdf8f67722d716",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar78.txd",
+                "to": "KPLoader/zx-radar-detailed/radar78.txd",
+                "sha256": "3b8fff1266a5179e641a942575df521f5a94e54edd64bbff3a37f0a2651ef620",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar79.txd",
+                "to": "KPLoader/zx-radar-detailed/radar79.txd",
+                "sha256": "fcea887adf83097fe7b3b1748571e5b528f8e8a49a92ecdfc0417884aac5a8b8",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar80.txd",
+                "to": "KPLoader/zx-radar-detailed/radar80.txd",
+                "sha256": "ccdbfde1947e4f5a8c72e54f607c2d4520fa441357d68601d2b78e0da83c3265",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar81.txd",
+                "to": "KPLoader/zx-radar-detailed/radar81.txd",
+                "sha256": "e78289bf58c7177907d8e9c789fc6db2832adb6e72ad827c187143c4e4d50da7",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar82.txd",
+                "to": "KPLoader/zx-radar-detailed/radar82.txd",
+                "sha256": "5add5bb4e2c4960275f47511a319b672ac0e9211972f82b542475627e1d5ecaa",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar83.txd",
+                "to": "KPLoader/zx-radar-detailed/radar83.txd",
+                "sha256": "298e5d770c4ce50f93ad08b5e8efcf6fb5f5333c242f623b34d1f5d45d6dcecc",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar84.txd",
+                "to": "KPLoader/zx-radar-detailed/radar84.txd",
+                "sha256": "458fbd2df18cb26cea1009c2809a5bcefd8d9a613dcda18ba575bd6e960ffb41",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar85.txd",
+                "to": "KPLoader/zx-radar-detailed/radar85.txd",
+                "sha256": "b68bd2662f098c45d004bec94dc876d11bb8f0658ab54d4f0784b81096e7cadd",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar86.txd",
+                "to": "KPLoader/zx-radar-detailed/radar86.txd",
+                "sha256": "b7b5d6abe1ad2c4bb2552c874aa7ce9375c52e665525a0e2f69efd84e4617fb9",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar87.txd",
+                "to": "KPLoader/zx-radar-detailed/radar87.txd",
+                "sha256": "e1bd85c433ec55ba83b9a2dfdbaebd4b4e8c084d0f0cabd6254993dc180752cb",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar88.txd",
+                "to": "KPLoader/zx-radar-detailed/radar88.txd",
+                "sha256": "0bdfc6cdc01459ec5b2e327fd50cec96ffab78a5385747d3564b749fc81a47be",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar89.txd",
+                "to": "KPLoader/zx-radar-detailed/radar89.txd",
+                "sha256": "204cfa6ec268c471701e45740dd26fa9fa747f5636101934ea18121d567f64a5",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar90.txd",
+                "to": "KPLoader/zx-radar-detailed/radar90.txd",
+                "sha256": "2562f4bc656f5f9f5855b0a7320855d322fa1c28b0e963e9b1a21bcf4698ad35",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar91.txd",
+                "to": "KPLoader/zx-radar-detailed/radar91.txd",
+                "sha256": "236b6fe6b38c94d3d4711fa623217c5bed62e38bd85d6f2d354bf2fd8da37038",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar92.txd",
+                "to": "KPLoader/zx-radar-detailed/radar92.txd",
+                "sha256": "eb1481dd704109f156bfa7d1c64923adea9f4899b866779b095b50117ac785e2",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar93.txd",
+                "to": "KPLoader/zx-radar-detailed/radar93.txd",
+                "sha256": "d1623f7e1dd167f818415b4b5b0c7f20f8f04944e1450252f0849bf8c272387c",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar94.txd",
+                "to": "KPLoader/zx-radar-detailed/radar94.txd",
+                "sha256": "a0a5b279a5c07b5b3713d160bd00b41762fe6db53a7bfc7429c5dfb5a3168581",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar95.txd",
+                "to": "KPLoader/zx-radar-detailed/radar95.txd",
+                "sha256": "8fef74e35316eea977a7b38a3d019ced3842bf807821501bfc28a5fbfd9f8d49",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar96.txd",
+                "to": "KPLoader/zx-radar-detailed/radar96.txd",
+                "sha256": "48eb9f5cbd6377cc4cff696056684fe6a526bb510b630f73d7be38617d1bc41b",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar97.txd",
+                "to": "KPLoader/zx-radar-detailed/radar97.txd",
+                "sha256": "3bbcf89d8c8faa172aa6d66b9d48a94b33c9b67a4f501a73c5b958e622340568",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar98.txd",
+                "to": "KPLoader/zx-radar-detailed/radar98.txd",
+                "sha256": "8479cc172fc0edddfdcafbdbf194c8b9dce7d8f79df9da2644dc5090e389778d",
+                "size": 32936
+              },
+              {
+                "from": "DetailedRadarMod/radar/radar99.txd",
+                "to": "KPLoader/zx-radar-detailed/radar99.txd",
+                "sha256": "4853d6b09fa27067e92bd9642f623d661be9d214bc7d74f885b71f4988aace56",
+                "size": 32936
+              }
+            ]
+          },
+          "group": "radar"
+        },
+        {
+          "id": "radar-google-v2",
+          "name": "แผนที่เรดาร์สไตล์ Google",
+          "description": "แบบเดียวกับสไตล์ Google แต่เป็นอีกชุดสี (V2) ครบทุกช่องของแผนที่\nเปลี่ยนแค่ภาพแผนที่ ไอคอนและกรอบมินิแมพของ Career เหมือนเดิม\nผู้สร้าง: Pawelo (แรงบันดาลใจ: yojo2)\nติดตั้ง/ลบได้ในคลิกเดียว ไฟล์โหลดตรงจากหน้าผู้สร้างบน GameBanana (เราไม่ได้เก็บไฟล์ไว้เอง)",
+          "author": "Pawelo",
+          "category": "graphics",
+          "kind": "ui",
+          "section": "visual",
+          "tier": "low",
+          "fpsNote": "FPS ไม่เปลี่ยน",
+          "version": "1.0",
+          "images": [
+            "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-1201/radar-google-v2-1.jpg",
+            "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-1201/radar-google-v2-2.jpg"
+          ],
+          "lowEndWarning": false,
+          "license": "CC BY-NC-ND 4.0 (GameBanana: ติดตั้งได้ ห้ามแจกต่อ)",
+          "source": "https://gamebanana.com/mods/27440",
+          "targets": [
+            "KPLoader/zx-radar-google-v2/"
+          ],
+          "installSize": 9461376,
+          "download": {
+            "type": "archive",
+            "format": "rar",
+            "url": "https://gamebanana.com/dl/22891",
+            "sha256": "169e7d7fe00c7c3f47b5f82079c4d82229c1a0d2addebce158954b15beca19de",
+            "size": 3698927,
+            "map": [
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar00.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar00.txd",
+                "sha256": "cecdff31b567aa5ccb896efc71f97e9f7acbeb377c8309d5c7258328865b920b",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar01.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar01.txd",
+                "sha256": "3658c09f277b5b60dcb5bfb08eb74fb11ec5d2c66975b53c7fc6ba1ede5293e2",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar02.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar02.txd",
+                "sha256": "c55fe984a6af3190b25156514a4d00c90979f32c08bcc688507c32e36a3531e2",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar03.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar03.txd",
+                "sha256": "96322fbdf71e4a05010052ffac629d63268de567fe33dce35764f09616070a30",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar04.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar04.txd",
+                "sha256": "c1c02c56303a65ccdb517eed0f530524641e4e74af8c50f1e1201ef429e9e1ed",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar05.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar05.txd",
+                "sha256": "09461c306b3fc9d8acc718c4fa05aa16012b327148cf137ad4a4bebd58b07d62",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar06.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar06.txd",
+                "sha256": "22c7e19991e5346d4fd8329a4408e3423aed272072483a356fc7d77434821ca6",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar07.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar07.txd",
+                "sha256": "333daeb8cffe7f88eeabfa72742853a6c94f5c00f55bc5988ba700560eab4842",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar08.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar08.txd",
+                "sha256": "1f1edf0c61a27d7b40fab4ebed8411a8488dee7736f196bdc024ae5fed373ee2",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar09.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar09.txd",
+                "sha256": "113d111e2c38e4b7dc3b35bb16e1497742f17c2bef3b495ec8396c5a080cc319",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar10.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar10.txd",
+                "sha256": "54191d8ccdab5c9a0471d1716cee5102006e8e98d819129fb458814926d4397b",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar100.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar100.txd",
+                "sha256": "f90301db6f314b263103216a38f4c41a71b4cb87c7c574ba7e8d2631df8c0850",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar101.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar101.txd",
+                "sha256": "5b619e2cbeeb0b9a7e209808548eed13bf8ef92df7fa9d6ea8395cd90dba6a5c",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar102.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar102.txd",
+                "sha256": "397c87ca919ca369c5cd7419ce35e4df7b6e7758391103f3f0c5b7357826c0e3",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar103.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar103.txd",
+                "sha256": "b2da7607732d1c9487059310c1527462bb57f0381cb64e30eba2ad5b5fe3ef72",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar104.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar104.txd",
+                "sha256": "f5e91fe8d2cf23b16eb2e3f4d04648ce247e7fc33f4476321e8d5ba26a2aab0b",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar105.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar105.txd",
+                "sha256": "0e422647e982fd4b9946c388d0d2f44ccaaef3283cc75057efd564bdde7265d6",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar106.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar106.txd",
+                "sha256": "f0a06904d57d81c9cd3050dc431e1b329b07197b2c25872f6735b11e045eefa0",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar107.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar107.txd",
+                "sha256": "b248796f94855ca33d940af475a56ca71e0d6ba7aa33a143d32760d3acf889f4",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar108.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar108.txd",
+                "sha256": "f54a23390245865a51a90494a62bdc56c42c3bec2c01a6c1928c08be7afc1f32",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar109.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar109.txd",
+                "sha256": "191b5ebbeca2f1cc7112077e05fb7bfac161627778874f1301daa7d4bc099547",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar11.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar11.txd",
+                "sha256": "c2d84ae7f0bde3c7997845a946347d9990d771bed5e65c2e184863fe0be0ddc4",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar110.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar110.txd",
+                "sha256": "18c76416a75d447e18479996a1103748f47a455db02b3611f53dd6d9fe1c60d5",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar111.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar111.txd",
+                "sha256": "f9d719bb0c77851f88a08adb74dce98411aefa1b75135d8924e98b6e42402535",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar112.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar112.txd",
+                "sha256": "d405398d286f71897f50110c8f55963912dc768e38fee2505a5acf2fcb4e44bb",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar113.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar113.txd",
+                "sha256": "9372ed82e4e5b4d4eb2b424c8a5ee060a474bdb3bc9ff820c03f039198ee9684",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar114.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar114.txd",
+                "sha256": "1c1c7d62aa45f65bbc408dab49f50179c44fa8a3bfa0620f86b5c7dbd9050915",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar115.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar115.txd",
+                "sha256": "d307e49992c3e5faf59e4c1f8114434cd284cfc9070bb4a19c6240af9a9a0760",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar116.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar116.txd",
+                "sha256": "efc6958a0ddfba855203aa38f1c241b21246084ed1fbb5a2abb9f25616398c1b",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar117.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar117.txd",
+                "sha256": "0dc7b08e6aff52d200ea0317e8360d47b2293c0656d54f2bd1eea053796bf83b",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar118.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar118.txd",
+                "sha256": "1f272fc318e997649ffd35220986358b65af57374e62fc00d8aa6082adec1134",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar119.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar119.txd",
+                "sha256": "cf5d432e65dd72c3901a69b5f353e6efae07ebf827c2de5f68ff853409b96bec",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar12.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar12.txd",
+                "sha256": "5d597c8183cdb36c0e5675c8051ccc7726ad574600a578c12909604ebe52247d",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar120.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar120.txd",
+                "sha256": "f5e2e9d153b711bd297d48e4f35a36f808648b9285c5d674944b8edb1201cd65",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar121.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar121.txd",
+                "sha256": "a8d119cef9297f119f0bf1ff8605a28e12ff0b6a6a0c7de8ea1465f7554c9d28",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar122.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar122.txd",
+                "sha256": "5e40714a0b19a69652a016164dd08f91579b810a7e9e5ae761f8b9cce78282b5",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar123.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar123.txd",
+                "sha256": "8fbd8368da7721a3366dd9640a80038583642ed19dee2d69fc9b600355d7312a",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar124.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar124.txd",
+                "sha256": "66d6b29d4bba76ac42bb6ad0770facd84dfb13e59cbe70b7dde182bdd1166c3e",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar125.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar125.txd",
+                "sha256": "83b9f7e9f20a81e6d302e3dfbab23bd8192164979163db2f1dbe948f37740fd9",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar126.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar126.txd",
+                "sha256": "0fb7c81c39af5a455d29256871a6821b2f7565a95bab7993c75d20ab522d11ba",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar127.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar127.txd",
+                "sha256": "2e7c777541b1574c81457110993fc337c92e862537d764687ba1723ea825d68c",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar128.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar128.txd",
+                "sha256": "bdc952f02454d7aa6bf82226fd5bb63229d80b1bbff01226c74bf68d593a6402",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar129.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar129.txd",
+                "sha256": "11bb2c91a623972be35e39bd5525dd90c1734b7c5c4f61d60bb47af0254e794c",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar13.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar13.txd",
+                "sha256": "771689fab5b6289a7b66e349aabd88e950caeccc42e4fe0389fc04ebd1898819",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar130.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar130.txd",
+                "sha256": "62bf48cf318ebb8da7901ca14e2db6205aba116a1ecf8a4b5e81870413d584f9",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar131.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar131.txd",
+                "sha256": "41b8415a08320e13e7dd81aa9abf60dda9c3f9c133a804f0db9e8124adaf1a75",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar132.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar132.txd",
+                "sha256": "70a49eafe349b9f5d80f7630449787e4c5effac313734459ba8cf0b2b10b02c4",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar133.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar133.txd",
+                "sha256": "07c44f982f9709e5fd8f8bac876c46e479512544ae18953075eb3054ac92b270",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar134.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar134.txd",
+                "sha256": "f24114a3f42fa2570d70f105dc1fd4fb04fba044d95555bca8ebb5bc21fa1c80",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar135.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar135.txd",
+                "sha256": "8a6f50ac54364ef59f4106e4d6df0f37f3fac29afdc57a425888e256400e7834",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar136.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar136.txd",
+                "sha256": "fe35d8cdc74a03af2ad05971ccdb1828c2ba3802a4bb1319e1ad41d450804805",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar137.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar137.txd",
+                "sha256": "d894a53a0a54bafb77330c4e46b0e4437328754574cdfaa0d831680ec1990f93",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar138.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar138.txd",
+                "sha256": "f9af7bd2f3f41a313f54e39328f8c8c5ec8ec88e356bfeb984fedc3ae9ecd1b1",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar139.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar139.txd",
+                "sha256": "7dd4f8799c9cb8d93e978456a699a8d447d8bbbd21a95649ab247670e5a390ed",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar14.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar14.txd",
+                "sha256": "829b8377c135b742e8d079a4c41faa774914db9fc6cd4511397733c3fd211f0a",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar140.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar140.txd",
+                "sha256": "5b9975d4a1631cef77b8e90e812f7827941f643c48da97a881d2c832ade2c5f5",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar141.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar141.txd",
+                "sha256": "121adde6af33acdbf95cdeef58cc761a28b7d9881daba6a32f31f59e45aa35da",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar142.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar142.txd",
+                "sha256": "3e9910b08f4d9b0b5ab3cbb9a07a3d33ef0a7d5b6a7664a40e01e5108ce4a7a7",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar143.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar143.txd",
+                "sha256": "0487786a04336fd7e84f866f5d972f06a643c623c5928430d3e959e2c37a5ec6",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar15.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar15.txd",
+                "sha256": "73ec594e70512289ce8e107db7bfbd911c588d5c8b23556f13c16554e9d090a5",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar16.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar16.txd",
+                "sha256": "66a4407179f08902ddaf1b4da8f5c136aa16f3e8b328d73bec8ac7fac7521a57",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar17.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar17.txd",
+                "sha256": "d4f20ed6ca36059fcbb41a65e8909d323535cba9dc0991c7f2d7d46d34e724ea",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar18.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar18.txd",
+                "sha256": "aba71a3cbc85779254dcc8f881aaf2ff75a83904ee5e33ee045859a7c7e92d95",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar19.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar19.txd",
+                "sha256": "21fa9ad1ad6a4ca0c2b00d686d2c9c2a8f67b81ccdf880f0aa942bf88c15df80",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar20.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar20.txd",
+                "sha256": "3656037a0775a80962482b023e1b79d3d2b9b5beb23ee7eae769351834a8fdc5",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar21.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar21.txd",
+                "sha256": "39d55b721f68505b1dfae6d0463f13ee1c22c758e6c0ee822e3df19223e517dd",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar22.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar22.txd",
+                "sha256": "46e9304c7c34cdb606e853fd33574e3a7a98d0be751f5ec0cd09128db1c2d84b",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar23.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar23.txd",
+                "sha256": "d7b91d302c8fd6be9bf53284a3260713b1ca835ca75ce92d01a14b7dce3f83d0",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar24.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar24.txd",
+                "sha256": "da0bb54f1cf372d5a148b0ae39415891c0d11fa4ce4133a038169a12d235a8ae",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar25.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar25.txd",
+                "sha256": "62dfc1d5280ce4516fcc7401d9a9c6efb0bc35c7d380aa33168777f8adccacd3",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar26.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar26.txd",
+                "sha256": "48cc1aa3b5b449bc510483a10cd6055bb50289c24c4f1f747aebe4c829f4b018",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar27.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar27.txd",
+                "sha256": "96578e7f05b0812a256e1599eb7ee1b05d74dff293109412893b56a997ea168d",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar28.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar28.txd",
+                "sha256": "bd67620f14055f52fa17cb758c18241c0894139200c9c06b26e076df87081c1e",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar29.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar29.txd",
+                "sha256": "c6af90c1d013c9e53f6bd91e2357f7c73aa1fff2800f04dc83eedb6f0b4019e8",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar30.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar30.txd",
+                "sha256": "a0a01f802c1f693af69195f35e2e00559d8976967478289a945854f04a30d885",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar31.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar31.txd",
+                "sha256": "14fc9719104a0a03dcfdf7db1a25187b863c488a90ca732328de91bd6b970e73",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar32.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar32.txd",
+                "sha256": "70539ef7e126f12b29e43c74873f4cdeda9fe6120fc06df617a3f65c01828421",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar33.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar33.txd",
+                "sha256": "347d195200fde2a3bade5cd5e6e562fda6d7cb4a46b9193b2b9f92d842574549",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar34.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar34.txd",
+                "sha256": "2be0bf8183c6bb7f5b48fba81a5d2cdfd49e35f0faed965f38dabc691f670cf5",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar35.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar35.txd",
+                "sha256": "06838a3772f3df614ed7628c3dd70f0b4a0e1898d5fe8d1d655d1cb766159fbd",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar36.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar36.txd",
+                "sha256": "a7f5a38aa663a8bb3721b316e17b70f587c6043e4b97a3e3a686c66e57737bac",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar37.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar37.txd",
+                "sha256": "1831b666da9cdd620ba90335e13215ab8205fbd56c5bcf03bd6fdf6a4ec7cbef",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar38.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar38.txd",
+                "sha256": "b1f00464f85bf947853fb7e57a4571876e3b742e5f1cabc79268036097343093",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar39.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar39.txd",
+                "sha256": "b7c43aa5163c860e6311c1c69e7d1a71e800bf7d541f3e7f05a93085af7fa1b9",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar40.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar40.txd",
+                "sha256": "66762a61dee3eed8539664cda353ff7a63f12d33aa50431d93c14b81b04daaaf",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar41.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar41.txd",
+                "sha256": "5c236bf7d6600b5c27d1c54ddc51a09ba27f66b91c3395c8bb5d6f593431b20d",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar42.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar42.txd",
+                "sha256": "36aa56270324cc848dca669feb284444c260564a3c697a625634f43d4d6f41a3",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar43.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar43.txd",
+                "sha256": "d4b2190640ec7a948743d82181c10128569dd726ee95139afc93aa22c97f50a0",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar44.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar44.txd",
+                "sha256": "c660d85d6cf886d419d15c2742f34514e71ec57d473b96bcb8e948dd041c7d68",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar45.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar45.txd",
+                "sha256": "c4cb80c4153952c9d397f3e049b5b557e131b395a0e5f4a52e2d55888aa38f8e",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar46.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar46.txd",
+                "sha256": "73d93d43cbc7f7bbffe5468023b2e55ce2db5b9774c241c66518d61c3db572c3",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar47.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar47.txd",
+                "sha256": "3f1d21d71ab7dc18b1b5a829a7a6feefc5e3b1e119ac8e56ac063dce97a797d1",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar48.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar48.txd",
+                "sha256": "a1799f1e2eea0f63bcd47dbe1ffc17594681c398d39bb1ccad25d3837d1e1d3c",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar49.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar49.txd",
+                "sha256": "12d176b0b77abc67adbd469a437e77154a2e481930e4d2738e5520c633d12e25",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar50.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar50.txd",
+                "sha256": "b992d55c2c8ebe26fbba46b3f2d373041a6b2bade37b83d75603d633b8858354",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar51.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar51.txd",
+                "sha256": "a84004cb614852cfb22ce2aaace6726df2190d662ad015c6a3d2b042724aa84e",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar52.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar52.txd",
+                "sha256": "8b4d72b0dc4a9d05dc4b4974f2f0436b9722fe244f64aed8c83cf71f01f7e1c3",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar53.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar53.txd",
+                "sha256": "0f1c55834150da7c6f935d9db939f81c268b04075e8697d00f15183636475c7d",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar54.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar54.txd",
+                "sha256": "b2bc156cae4c69f5bea8b7481bb5e8a834e88d0c8995547379e39b9cc79297c2",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar55.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar55.txd",
+                "sha256": "15cfc6d8adcabccccee904056d3c83087295ff069cb34d5f57e3c645c18beb5d",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar56.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar56.txd",
+                "sha256": "b3bf414b8254d40fe8b152474901f78681cea0f6b4d75fac16fdfeae5a8a2e1b",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar57.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar57.txd",
+                "sha256": "6cad4d63acc4f0f2d544cdac1a76252cef33836282399373309868e8038c44df",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar58.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar58.txd",
+                "sha256": "09544f16edf49cb5bbdbd52f210f304da7dbb1bacbb8b5aa64bacf1540b734c7",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar59.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar59.txd",
+                "sha256": "77f730aadd6da40893146b7075ed436b6fa0472c3446537a74d84cfc96e57883",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar60.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar60.txd",
+                "sha256": "1500f9abe9ccfa59b5a2090dc64639b71685c2f26b649404aa16085cd9b72415",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar61.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar61.txd",
+                "sha256": "e9c4617d46866c20133690fef9564fc87e6f35cd5d4a1aef189c88648cf00e43",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar62.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar62.txd",
+                "sha256": "df1780c82523238fe6abd9bde01eaed6dbcd834d3aea5a1972b2a0b2aad645cd",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar63.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar63.txd",
+                "sha256": "15ae7c00b6c31ec6f28b390d1de0a3452b69ac275c7774c921af5acbbcc51f44",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar64.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar64.txd",
+                "sha256": "d5bba668b0f561de6596a949fe6e307220910c46808644ead504013ac767395e",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar65.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar65.txd",
+                "sha256": "d0d896d4669a46cc55bfd2a17fce80486f5b66f6c7d4bfa3dfa0402c8d306020",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar66.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar66.txd",
+                "sha256": "c996571e55841f99e719d4df1e3e5ed7e6618f93b83edce1f427b7650d7ccf7c",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar67.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar67.txd",
+                "sha256": "c8eb2dbec8946bf698e4a57dc005f3ab26f47ad68dfe6a2082e765a50b6d6b6b",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar68.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar68.txd",
+                "sha256": "26369bc6a642e84884bbf99c4c4292fa85d3748d3b51281d094a65cda394b1c4",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar69.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar69.txd",
+                "sha256": "6d0fe22918df36a6c38b7759863a29bbc7bb6d2de8394ac249b25311f02ed9e1",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar70.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar70.txd",
+                "sha256": "4492f5ee3df7af5c1e658e93ef9e979350e8d5501c60dbc3756632dc811850fd",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar71.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar71.txd",
+                "sha256": "bfbab83b1abc99f773272a3a9e8383d02ef9807f4fea8ae7fd1444fd223f1402",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar72.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar72.txd",
+                "sha256": "ccaec7c16b0af1ddeb7fe188b8b6188d1493ed7358da737b1a56a4b935b95a52",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar73.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar73.txd",
+                "sha256": "6909cf86c036b9c8aea62be891a18df59594cc0e709f3787e009f085f564c035",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar74.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar74.txd",
+                "sha256": "1efb6d139a12cfb89e9ca47bafa0bcbb7594772529a4382572227edd56cb61aa",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar75.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar75.txd",
+                "sha256": "ef205701b584c6d3fb7dbcdd3e9888de7ee25752c64322323aa1614483c26123",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar76.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar76.txd",
+                "sha256": "220e1c8f0dfc3faaf2cb2573dfe2a56e455e070d3c288598d1661f8c1ec12faf",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar77.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar77.txd",
+                "sha256": "554620c92f4a83cd4894d589f22a5495452c96d3877e7c0e006d4f540705cc3c",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar78.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar78.txd",
+                "sha256": "4eb3c729d0846c3f9c5da9e48fdac4555cd22c6d719d83fbf89e5de78dc563de",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar79.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar79.txd",
+                "sha256": "11f52a6f68c3828e9467cfad0e595c51d6c0632dbb1918c35bd7cd0e44050b25",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar80.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar80.txd",
+                "sha256": "245600aa3ef4477fa67f4dfd630a617d4e3c3e16134f88f095302e4e60d6fd12",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar81.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar81.txd",
+                "sha256": "5ca72886b6a22317a1543e0f9ea018e7fb18f6acfe06d9affda68b09e6ddce35",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar82.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar82.txd",
+                "sha256": "9bce883f0415ea9537f180f84e871c941435e44f6fa29886d069297bcb4e70b3",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar83.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar83.txd",
+                "sha256": "1a021079b9ec077ee628d5fc388158fba1488647d778f213bd8f5bfd75e75892",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar84.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar84.txd",
+                "sha256": "cab8007a8698dc4e8b0b3b71dfd97e0fd92af36c43c74382797ee2be3e815c71",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar85.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar85.txd",
+                "sha256": "9db00e80053b34cbc94e8d87163a4b9b5c86f3622ebd2bfc27141aac7f1af208",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar86.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar86.txd",
+                "sha256": "9736143940a887bd4b8581cfa3fbe608ad23a08eef4b12ebf32587eb4fa7db93",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar87.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar87.txd",
+                "sha256": "ab421d41af43ca1a1dc2caaf392a6d2b5961f676d49fcd5b73caf3c7ce41e96d",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar88.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar88.txd",
+                "sha256": "20854f6436c69679f24e86523d1e13d6fb13e408326b696a62767a82702a1be4",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar89.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar89.txd",
+                "sha256": "12787845321c158febafe0e1a04731b07ca0b109044c51ff8421c5ae15c844dd",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar90.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar90.txd",
+                "sha256": "3af43e9c4c3d79c74f9d708d197d30d6ce119c4537346190f39e040106b80155",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar91.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar91.txd",
+                "sha256": "14b6a26dd5510479008d027ab336635825963a19826674f6703e663c32b38f10",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar92.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar92.txd",
+                "sha256": "67108c1e5145c8c19f4d60ef83ba6dcdb5927141ea35c8dfc30f5800df2eefe9",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar93.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar93.txd",
+                "sha256": "753a0578c11d42d7b0fd92a44c0596abbf4b1d12d60b1163330ff3b3cc5a96b5",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar94.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar94.txd",
+                "sha256": "18eec607d1a74d0601dd1d121a0924682c36badfeb8ad6743664741043c76e51",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar95.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar95.txd",
+                "sha256": "1a235724f1d3a401a59dd0741a574bc751688afe5d852a0cbe3db694643c8823",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar96.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar96.txd",
+                "sha256": "dfa8df6104d62095416dbc7887af7231d11e727dfc45d6ea74a3a8ad20835fea",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar97.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar97.txd",
+                "sha256": "478d219ddf0663985dd7c0d80270eb224f2ffe745ddb4c1d291936b0167533ed",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar98.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar98.txd",
+                "sha256": "e0188744b0de90f9f52f195ec5f5bac872194a15abbeac9e3c01db5761bfb52c",
+                "size": 65704
+              },
+              {
+                "from": "Google Style Radar Map/V2/gta3.img/radar99.txd",
+                "to": "KPLoader/zx-radar-google-v2/radar99.txd",
+                "sha256": "3003d339602049794151909e6f5c2577ca3698570308ec395264b82006e7fbaf",
+                "size": 65704
+              }
+            ]
+          },
+          "group": "radar"
+        },
+        {
+          "id": "perf-lite-textures",
+          "name": "โหมดคอมสเปกต่ำ: พื้นผิวเบา",
+          "description": "พื้นผิวของเมือง (ถนน ตึก ต้นไม้ พื้น) ลดขนาดลงครึ่งหนึ่ง ใช้หน่วยความจำการ์ดจอ ~1/4 ของเดิม เกมโหลดแมพเร็วขึ้น กระตุกน้อยลงบนคอมการ์ดจอออนบอร์ด/แรม 4 GB\nภาพเบลอขึ้นเล็กน้อย รถ สกิน อาวุธ มินิแมพ และของที่ Career ทำเองยังคมเหมือนเดิม\nทำโดยทีม Career City จากไฟล์ของเกมเอง (ไม่ได้วาดใหม่)\nใช้คู่กับเมืองหิมะไม่ได้ (เปลี่ยนพื้นผิวชุดเดียวกัน) ลบออกได้ทุกเมื่อ",
+          "author": "Career City",
+          "category": "graphics",
+          "kind": "textures",
+          "section": "perf",
+          "tier": "low",
+          "fpsNote": "ช่วยคอมการ์ดจอออนบอร์ด: โหลดเร็วขึ้น กระตุกน้อยลง",
+          "version": "1.0",
+          "images": [
+            "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-1201/perf-lite-textures-1.jpg",
+            "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-1201/perf-lite-textures-2.jpg"
+          ],
+          "lowEndWarning": false,
+          "license": "Career City (สร้างจากไฟล์เกม)",
+          "group": "lite-textures",
+          "conflicts": [
+            "sa-snow-conversion"
+          ],
+          "targets": [
+            "KPLoader/zx-lite-textures/"
+          ],
+          "installSize": 169883888,
+          "download": {
+            "type": "zip",
+            "url": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-1201/career-lite-textures-1.0.zip",
+            "sha256": "a949a60f464021a0abe9d345f9c829605cf6a26b784a089f68754bbedf5b4312",
+            "size": 121457570
+          }
+        },
+        {
+          "id": "perf-lite-textures-ultra",
+          "name": "โหมดคอมสเปกต่ำมาก: พื้นผิวเบาพิเศษ",
+          "description": "พื้นผิวของเมืองลดขนาดลงเหลือ 1/4 ใช้หน่วยความจำการ์ดจอ ~1/16 ของเดิม สำหรับคอมที่เล่นแล้วกระตุกมาก/แรม 2-4 GB\nภาพเบลอชัดเจน รถ สกิน อาวุธ มินิแมพ และของที่ Career ทำเองยังคมเหมือนเดิม\nทำโดยทีม Career City จากไฟล์ของเกมเอง (ไม่ได้วาดใหม่)\nใช้คู่กับเมืองหิมะไม่ได้ (เปลี่ยนพื้นผิวชุดเดียวกัน) ลบออกได้ทุกเมื่อ",
+          "author": "Career City",
+          "category": "graphics",
+          "kind": "textures",
+          "section": "perf",
+          "tier": "low",
+          "fpsNote": "ช่วยคอมสเปกต่ำมาก: โหลดเร็ว กระตุกน้อยที่สุด",
+          "version": "1.0",
+          "images": [
+            "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-1201/perf-lite-textures-ultra-1.jpg",
+            "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-1201/perf-lite-textures-ultra-2.jpg"
+          ],
+          "lowEndWarning": false,
+          "license": "Career City (สร้างจากไฟล์เกม)",
+          "group": "lite-textures",
+          "conflicts": [
+            "sa-snow-conversion"
+          ],
+          "targets": [
+            "KPLoader/zx-lite-textures-2/"
+          ],
+          "installSize": 125861688,
+          "download": {
+            "type": "zip",
+            "url": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-1201/career-lite-textures-ultra-1.0.zip",
+            "sha256": "406fdba57505be43a6c585c67e026ca638547fd0840a69f24c8b8668e2b2c70c",
+            "size": 86947543
           }
         }
       ],
