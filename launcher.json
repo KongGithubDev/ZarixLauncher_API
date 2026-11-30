@@ -1008,8 +1008,8 @@
       "uiManifestSha256": "d36ed1ca9f61f30a6d717bb9997150a05b3f33f3c864287b82601c622c3fa334",
       "uiSet": "c8b40c7a",
       "version": "2026.11.07.2",
-      "mobileIpaTestflightVersion": 2611300352,
-      "mobileSig": "kps1:cc1:tdPQmVrMRjSbigJF6OvoneaG/LeaWLPYC4DrN18JQri2m2T54iJKM8W8q+/1oTjnb0Yv44fJOjo1ZAG6gSg2Cw==",
+      "mobileIpaTestflightVersion": 2612010200,
+      "mobileSig": "kps1:cc1:nN1pGcDC8YLEdlV17km0pIOLl4tKE9o1AoOP1eyp8q4C/d4PRq9BDtkLeQb6LWikiMvCYwyLCdvBJTKhRXI/CQ==",
       "joinTicketUrl": "https://api-mobile.gta-career.com/launcher/ticket"
     }
   ]
