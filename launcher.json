@@ -3536,13 +3536,13 @@
       ],
       "mobileIpaUrl": "itms-services://?action=download-manifest&url=https%3A%2F%2Fios.gta-career.com%2Fmanifest%2Flatest.plist",
       "mobileIpaPage": "https://ios.gta-career.com/",
-      "mobileIpaVersion": 2612011925,
+      "mobileIpaVersion": 2612020159,
       "uiManifestUrl": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/kpui-career-c8b40c7a/manifest.json",
       "uiManifestSha256": "d36ed1ca9f61f30a6d717bb9997150a05b3f33f3c864287b82601c622c3fa334",
       "uiSet": "c8b40c7a",
       "version": "2026.11.07.2",
       "mobileIpaTestflightVersion": 2612011924,
-      "mobileSig": "kps1:cc1:Kb1Bp4kAiqc7IHCH09ww1CmEoEGL9u9plS+Qp1h9OdZemN+MBLLIlvYHQg+piyKwLxrfLUrI6iKdkMpjmy84Cw==",
+      "mobileSig": "kps1:cc1:SEoPJQ37qeqCeFe0M58ElpA/PE0zUzDZHFUzkADFGkEeZoZJSjwqXYMwsdeIVnHOkfp/Pg0X2r7BQY1CWat7Bg==",
       "joinTicketUrl": "https://api-mobile.gta-career.com/launcher/ticket"
     }
   ]
