@@ -140,7 +140,8 @@
               }
             ]
           },
-          "section": "visual"
+          "section": "visual",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/career-enb.webp"
         },
         {
           "id": "career-enb-lite",
@@ -172,7 +173,8 @@
             "sha256": "ed25303619a0a4762051fe2078beb7ef1abf29013d3040829f496549bdae69f6",
             "size": 777968
           },
-          "section": "visual"
+          "section": "visual",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/career-enb-lite.webp"
         },
         {
           "id": "career-enb-winter",
@@ -206,7 +208,8 @@
           "featuredUntil": "2026-12-27",
           "badge": "ซีซันคริสต์มาส",
           "theme": "xmas",
-          "section": "visual"
+          "section": "visual",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/career-enb-winter.webp"
         },
         {
           "id": "sa-snow-conversion",
@@ -239,7 +242,8 @@
             "sha256": "5145332b83472090cfc411cd9f3eaa6089e0d3de7763c3fe1e68c0034ee18cd2",
             "size": 338376621
           },
-          "section": "world"
+          "section": "world",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/sa-snow-conversion.webp"
         },
         {
           "id": "career-enb-sunset",
@@ -269,7 +273,8 @@
             "sha256": "4fd63c7205cbd5940a3da6c4dcc23f24fc28a62ef8fc4e2e9cd5d25f883f283c",
             "size": 777336
           },
-          "section": "visual"
+          "section": "visual",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/career-enb-sunset.webp"
         },
         {
           "id": "career-enb-ultralite",
@@ -299,7 +304,8 @@
             "sha256": "e5c010f4ad2bde6b087f8d79996c9f819430a25e938140908f6b73fdf36daa0b",
             "size": 777327
           },
-          "section": "visual"
+          "section": "visual",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/career-enb-ultralite.webp"
         },
         {
           "id": "career-enb-cloudworks",
@@ -329,7 +335,8 @@
             "sha256": "3e646a91e4f4a0b4ee467ae23ed7a975fb1a1aeed950433e4d5024440848ba68",
             "size": 934887
           },
-          "section": "visual"
+          "section": "visual",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/career-enb-cloudworks.webp"
         },
         {
           "id": "sadx3-ultra",
@@ -361,7 +368,8 @@
             "sha256": "e39c36a86da54abba3f9e0ec872e00dd93c1993b88a5485a6835bbcd617ae348",
             "size": 7006625
           },
-          "section": "visual"
+          "section": "visual",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/sadx3-ultra.webp"
         },
         {
           "id": "sadx3-cloudworks",
@@ -394,7 +402,8 @@
             "sha256": "67fdb50a6ecdd3ce710f52f7929e54ec6fcdf01268082528e2b567de46d969f8",
             "size": 7150834
           },
-          "section": "visual"
+          "section": "visual",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/sadx3-cloudworks.webp"
         },
         {
           "id": "sadx3-medium",
@@ -426,7 +435,8 @@
             "sha256": "55bb6460382e17e91794aab5cbedbba718128503dc14c77e41f20e0144ec27d6",
             "size": 7006662
           },
-          "section": "visual"
+          "section": "visual",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/sadx3-medium.webp"
         },
         {
           "id": "sadx3-verylow",
@@ -458,7 +468,8 @@
             "sha256": "de45b862e523e5ffbdcb041af1abcc841eacd2863841cf3dd93c68920256396a",
             "size": 7006686
           },
-          "section": "visual"
+          "section": "visual",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/sadx3-verylow.webp"
         },
         {
           "id": "enb-shader430",
@@ -490,7 +501,8 @@
             "sha256": "517864c39e5b845b266edce2f3bf5b572f89642b4a097329fa72d0174d793f28",
             "size": 3509109
           },
-          "section": "visual"
+          "section": "visual",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/enb-shader430.webp"
         },
         {
           "id": "enb-angel-warm",
@@ -522,7 +534,8 @@
             "sha256": "594cb6207f9ca4e56871e9a857b88ce02f1089833f8cea9356a25211d5d4c295",
             "size": 2801977
           },
-          "section": "visual"
+          "section": "visual",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/enb-angel-warm.webp"
         },
         {
           "id": "enb-angel-ccm",
@@ -554,7 +567,8 @@
             "sha256": "d59a7bcf24700e395c0bca5f46529585a7e01d20addccde4a98c00e60f65cedc",
             "size": 6361736
           },
-          "section": "visual"
+          "section": "visual",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/enb-angel-ccm.webp"
         },
         {
           "id": "enb-angel-pink",
@@ -586,7 +600,8 @@
             "sha256": "fca201d9498b13edf0eaef241c610133b7a7d2d5431ea5a89466d99e4bd4733a",
             "size": 8460198
           },
-          "section": "visual"
+          "section": "visual",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/enb-angel-pink.webp"
         },
         {
           "id": "enb-real-vision",
@@ -618,7 +633,8 @@
             "sha256": "0806e44ad3c026d44c49067ed51627e30e92cb72d81f82d2fcbde0610ebdc988",
             "size": 5284505
           },
-          "section": "visual"
+          "section": "visual",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/enb-real-vision.webp"
         },
         {
           "id": "enb-dreamer-verylow",
@@ -649,7 +665,8 @@
             "sha256": "4f007eee83d06789eb3e3607abc7faacfb88370be3d31f3168884094d7a08e0f",
             "size": 83037
           },
-          "section": "visual"
+          "section": "visual",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/enb-dreamer-verylow.webp"
         },
         {
           "id": "enb-visionx",
@@ -679,7 +696,8 @@
             "sha256": "b246e2358a26dd2e5295b43b323e4e0603cd24871546d832c9b2c2647c64aa65",
             "size": 6999362
           },
-          "section": "visual"
+          "section": "visual",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/enb-visionx.webp"
         },
         {
           "id": "enb-nicenatural",
@@ -711,7 +729,8 @@
             "sha256": "c1e7e7cb76ffe918ccdfb6758277548b6dbe37f46650883e6ddb7f092ee11aeb",
             "size": 8474828
           },
-          "section": "visual"
+          "section": "visual",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/enb-nicenatural.webp"
         },
         {
           "id": "enb-nicenatural-color",
@@ -743,7 +762,8 @@
             "sha256": "59ae99aad8b55af660ab21be7ced97660517cf22633153af7a9f94cf3484d3b8",
             "size": 8474830
           },
-          "section": "visual"
+          "section": "visual",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/enb-nicenatural-color.webp"
         },
         {
           "id": "enb-dsa",
@@ -773,7 +793,8 @@
             "sha256": "e25963ebd2b36b9de756018466e18061fc2fe2fea2bf5dc89232703dd3121597",
             "size": 82266
           },
-          "section": "visual"
+          "section": "visual",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/enb-dsa.webp"
         },
         {
           "id": "enb-lowpc",
@@ -804,7 +825,8 @@
             "sha256": "df3f7d77123a919e30c431ad5a610d2c4c9c93a1a1b209b9c848ad84d0a0233d",
             "size": 149610
           },
-          "section": "visual"
+          "section": "visual",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/enb-lowpc.webp"
         },
         {
           "id": "enb-gtav-lowend",
@@ -835,7 +857,8 @@
             "sha256": "d63d8aa632862a7c72737fc6a70885c7ef6a4e134f100b2a3813ec328bf0b46e",
             "size": 87225
           },
-          "section": "visual"
+          "section": "visual",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/enb-gtav-lowend.webp"
         },
         {
           "id": "p2dfx-sa",
@@ -866,7 +889,8 @@
             "sha256": "c6f74939fb9e2a2747bd5215dfce1cc0fa009d237b782f826497bbb43c0a268f",
             "size": 3517259
           },
-          "section": "visual"
+          "section": "visual",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/p2dfx-sa.webp"
         },
         {
           "id": "skygfx-sa",
@@ -895,7 +919,8 @@
             "sha256": "e3c4333360e36cd309129e44e8d41c861a8a2eb553cc4497a9683f713145d1e0",
             "size": 155718
           },
-          "section": "visual"
+          "section": "visual",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/skygfx-sa.webp"
         },
         {
           "id": "skygfx-sa-pc",
@@ -924,7 +949,8 @@
             "sha256": "8e0171c800ad8dfe382702a80457e8884ec0ac0645a1bebdebfbcefe9328d5df",
             "size": 155729
           },
-          "section": "visual"
+          "section": "visual",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/skygfx-sa-pc.webp"
         },
         {
           "id": "skygfx-sa-xbox",
@@ -953,7 +979,8 @@
             "sha256": "0239e4b820ca3b7b4063ca6f3e9a8b0b35058a1640b5e45b37a7269468f94448",
             "size": 155721
           },
-          "section": "visual"
+          "section": "visual",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/skygfx-sa-xbox.webp"
         },
         {
           "id": "skygfx-sa-mobile",
@@ -983,7 +1010,8 @@
             "sha256": "2227fc95db3ef32b224d53d57c3b9f78a3e79dab6d68d88ef4b3656cf6457f02",
             "size": 157557
           },
-          "section": "visual"
+          "section": "visual",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/skygfx-sa-mobile.webp"
         },
         {
           "id": "enb-kakuseries",
@@ -1015,7 +1043,8 @@
             "sha256": "6c0439caafaa675a29b57a20729236a80348a1affbf5a970123e576d8a13abc4",
             "size": 8684385
           },
-          "section": "visual"
+          "section": "visual",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/enb-kakuseries.webp"
         },
         {
           "id": "sky-new-clouds",
@@ -1054,7 +1083,8 @@
               }
             ]
           },
-          "group": "particle"
+          "group": "particle",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/sky-new-clouds.webp"
         },
         {
           "id": "sky-moon-mars",
@@ -1093,7 +1123,8 @@
               }
             ]
           },
-          "group": "particle"
+          "group": "particle",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/sky-moon-mars.webp"
         },
         {
           "id": "sky-moon-venus",
@@ -1132,7 +1163,8 @@
               }
             ]
           },
-          "group": "particle"
+          "group": "particle",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/sky-moon-venus.webp"
         },
         {
           "id": "water-guru",
@@ -1171,7 +1203,8 @@
               }
             ]
           },
-          "group": "particle"
+          "group": "particle",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/water-guru.webp"
         },
         {
           "id": "water-blue",
@@ -1210,7 +1243,8 @@
               }
             ]
           },
-          "group": "particle"
+          "group": "particle",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/water-blue.webp"
         },
         {
           "id": "world-tags-gsf",
@@ -1297,7 +1331,8 @@
               }
             ]
           },
-          "group": "tags"
+          "group": "tags",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/world-tags-gsf.webp"
         },
         {
           "id": "world-tags-graffiti",
@@ -1384,7 +1419,8 @@
               }
             ]
           },
-          "group": "tags"
+          "group": "tags",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/world-tags-graffiti.webp"
         },
         {
           "id": "fx-cdog-particles",
@@ -1423,7 +1459,8 @@
               }
             ]
           },
-          "group": "particle"
+          "group": "particle",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/fx-cdog-particles.webp"
         },
         {
           "id": "fx-new-effects",
@@ -1473,7 +1510,8 @@
             "fx-overdose",
             "fx-manobrenin",
             "fx-remastered"
-          ]
+          ],
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/fx-new-effects.webp"
         },
         {
           "id": "fx-overdose",
@@ -1523,7 +1561,8 @@
             "fx-new-effects",
             "fx-manobrenin",
             "fx-remastered"
-          ]
+          ],
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/fx-overdose.webp"
         },
         {
           "id": "fx-manobrenin",
@@ -1573,7 +1612,8 @@
             "fx-new-effects",
             "fx-overdose",
             "fx-remastered"
-          ]
+          ],
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/fx-manobrenin.webp"
         },
         {
           "id": "fx-remastered",
@@ -1616,7 +1656,8 @@
             "fx-new-effects",
             "fx-overdose",
             "fx-manobrenin"
-          ]
+          ],
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/fx-remastered.webp"
         },
         {
           "id": "radar-detailed",
@@ -2513,7 +2554,8 @@
               }
             ]
           },
-          "group": "radar"
+          "group": "radar",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/radar-detailed.webp"
         },
         {
           "id": "radar-google-v2",
@@ -3410,7 +3452,8 @@
               }
             ]
           },
-          "group": "radar"
+          "group": "radar",
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/radar-google-v2.webp"
         },
         {
           "id": "perf-lite-textures",
@@ -3442,7 +3485,8 @@
             "url": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-1201/career-lite-textures-1.0.zip",
             "sha256": "a949a60f464021a0abe9d345f9c829605cf6a26b784a089f68754bbedf5b4312",
             "size": 121457570
-          }
+          },
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/perf-lite-textures.webp"
         },
         {
           "id": "perf-lite-textures-ultra",
@@ -3474,7 +3518,8 @@
             "url": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/addons-1201/career-lite-textures-ultra-1.0.zip",
             "sha256": "406fdba57505be43a6c585c67e026ca638547fd0840a69f24c8b8668e2b2c70c",
             "size": 86947543
-          }
+          },
+          "thumb": "https://raw.githubusercontent.com/KongGithubDev/ZarixLauncher_API/main/assets/addons/thumbs/perf-lite-textures-ultra.webp"
         }
       ],
       "news": [
