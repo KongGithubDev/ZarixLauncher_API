@@ -76,10 +76,10 @@
           "sha256": "1f553bfbe8ff3bdd4f0acb6fb0481086620a1a6d8d91fe77471aa02c316ea9c4"
         }
       ],
-      "manifestUrl": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/depot-Career-City-Career-City-20261201T210122Z/manifest.json",
-      "manifestId": "66232a03d4ea4b936f5974fd27bd3de9306eb4030550695db023efd4d50c7dd9",
-      "manifestSha256": "59f2750fc639f0257a4b447dcfb2cf2eea90c7172baee5c73e13e0c4840b7c8b",
-      "installSize": 1454890581,
+      "manifestUrl": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/depot-Career-City-Career-City-20261203T175537Z/manifest.json",
+      "manifestId": "a752ae9b67e8fdf62cd5ff3e33063e059acfb82543d98181e5f2261ede71e75f",
+      "manifestSha256": "6085dde049b9c3acc34dc78d64930cdc292e23f8a2ba2e9d3d7bd03e2cc62090",
+      "installSize": 1469470049,
       "mobileManifestUrl": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/depot-mobile-Career-City-20261201T212206Z/manifest.json",
       "mobileManifestId": "2c9989ea7285fd2be24e8990040c88c877f48bd5859bda0cdb444ad2d47ad8cd",
       "mobileManifestSha256": "0a80ec960d125d2da6dac9f6a9fd6e79acc04448977d9913b0ceacaaf650477b",
