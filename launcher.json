@@ -80,10 +80,10 @@
       "manifestId": "45b577446552fb655e76c38cae76ba33eadce73668e312b0d0d5468adc3c9052",
       "manifestSha256": "6163ffafb293569885f708ce1439623fec561cccc48e62b6208805246470d9f2",
       "installSize": 1486867766,
-      "mobileManifestUrl": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/depot-mobile-Career-City-20261204T034746Z/manifest.json",
-      "mobileManifestId": "ddea5c428323f2880aaf463b9029c2ca553a5789600a6f59c906ddd693daf2a4",
-      "mobileManifestSha256": "71a1d1fcc19e18b6885e4454748ca8421f6ac61061ad99c1167d568950ba1b07",
-      "mobileInstallSize": 606584577,
+      "mobileManifestUrl": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/depot-mobile-Career-City-20261210T183328Z/manifest.json",
+      "mobileManifestId": "ac9550a68808c063d6f749ca8528ec974444d75e2cb134078102b540023441bc",
+      "mobileManifestSha256": "ec5d7b44a83d9709d292413852252c5649b62858b56edebe87da4909f5e2731c",
+      "mobileInstallSize": 606912823,
       "mobileApkVersion": 439,
       "mobileApkUrl": "https://github.com/KongGithubDev/ZarixLauncher_API/releases/download/apk-career-439/CareerCity.apk",
       "mobileApkSha256": "353328241c2064e082c532b54125a7518d78b5b8a0d29e653207e0f08232d289",
@@ -3542,7 +3542,7 @@
       "uiSet": "c8b40c7a",
       "version": "2026.11.07.2",
       "mobileIpaTestflightVersion": 2612040105,
-      "mobileSig": "kps1:cc1:XPW9CS7kKzv++PP0EqHXq6Z8+pGsoSNjEpxB1qZ+eHNnJeBmhVjVyRnamB4IRov3A/NuOIai+iwl5jvvbdVtBA==",
+      "mobileSig": "kps1:cc1:8h3SF2CVsR+hJF+qobGZyULIWWmS8lX9UJl2bRDQKi7VOtmWhmEt/sC9vPjeOtKwkqOqA6pZE5NtNvOjjQLOBQ==",
       "joinTicketUrl": "https://api-mobile.gta-career.com/launcher/ticket"
     }
   ]
